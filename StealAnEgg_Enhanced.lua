@@ -375,68 +375,96 @@ function HUB.Fire(name, ...)
 end
 
 -- ============================================================================
--- APEX GLASS UI ENGINE & ANIMATED SPLASH SCREEN (100% SELF-CONTAINED)
+-- APEX OBSIDIAN AURORA UI ENGINE & ANIMATED SPLASH (100% SELF-CONTAINED)
 -- ============================================================================
 
 HUB.Themes = {
     ["Abyss Cyan"] = {
-        Bg = Color3.fromRGB(10, 13, 22),
-        Sidebar = Color3.fromRGB(13, 17, 29),
-        Card = Color3.fromRGB(17, 23, 39),
-        Surface = Color3.fromRGB(24, 32, 54),
-        SurfaceHover = Color3.fromRGB(32, 43, 72),
-        Stroke = Color3.fromRGB(43, 59, 96),
+        Bg = Color3.fromRGB(8, 11, 20),
+        Sidebar = Color3.fromRGB(11, 15, 26),
+        Card = Color3.fromRGB(15, 20, 35),
+        Surface = Color3.fromRGB(22, 29, 49),
+        SurfaceHover = Color3.fromRGB(30, 40, 68),
+        Stroke = Color3.fromRGB(46, 62, 98),
         Accent = Color3.fromRGB(56, 189, 248),
         Accent2 = Color3.fromRGB(129, 140, 248),
-        Text = Color3.fromRGB(241, 245, 249),
+        Text = Color3.fromRGB(244, 247, 252),
         SubText = Color3.fromRGB(148, 163, 184),
         Success = Color3.fromRGB(52, 211, 153),
         Danger = Color3.fromRGB(248, 113, 113),
     },
+    ["Obsidian Violet"] = {
+        Bg = Color3.fromRGB(9, 9, 17),
+        Sidebar = Color3.fromRGB(13, 12, 23),
+        Card = Color3.fromRGB(18, 17, 32),
+        Surface = Color3.fromRGB(26, 24, 46),
+        SurfaceHover = Color3.fromRGB(36, 33, 64),
+        Stroke = Color3.fromRGB(62, 54, 102),
+        Accent = Color3.fromRGB(167, 139, 250),
+        Accent2 = Color3.fromRGB(56, 189, 248),
+        Text = Color3.fromRGB(245, 244, 255),
+        SubText = Color3.fromRGB(156, 154, 188),
+        Success = Color3.fromRGB(52, 211, 153),
+        Danger = Color3.fromRGB(244, 63, 94),
+    },
     ["Imperial Gold"] = {
-        Bg = Color3.fromRGB(14, 13, 10),
-        Sidebar = Color3.fromRGB(19, 17, 13),
-        Card = Color3.fromRGB(25, 22, 16),
-        Surface = Color3.fromRGB(36, 31, 22),
-        SurfaceHover = Color3.fromRGB(48, 41, 29),
-        Stroke = Color3.fromRGB(82, 68, 42),
+        Bg = Color3.fromRGB(12, 11, 8),
+        Sidebar = Color3.fromRGB(17, 15, 11),
+        Card = Color3.fromRGB(23, 20, 15),
+        Surface = Color3.fromRGB(33, 29, 21),
+        SurfaceHover = Color3.fromRGB(45, 39, 28),
+        Stroke = Color3.fromRGB(84, 70, 43),
         Accent = Color3.fromRGB(245, 158, 11),
         Accent2 = Color3.fromRGB(253, 224, 71),
-        Text = Color3.fromRGB(250, 247, 240),
-        SubText = Color3.fromRGB(182, 168, 142),
+        Text = Color3.fromRGB(252, 248, 240),
+        SubText = Color3.fromRGB(184, 170, 144),
         Success = Color3.fromRGB(74, 222, 128),
         Danger = Color3.fromRGB(248, 113, 113),
     },
     ["Crimson Pulse"] = {
-        Bg = Color3.fromRGB(16, 10, 15),
-        Sidebar = Color3.fromRGB(22, 13, 20),
-        Card = Color3.fromRGB(29, 17, 26),
-        Surface = Color3.fromRGB(41, 24, 37),
-        SurfaceHover = Color3.fromRGB(56, 32, 49),
-        Stroke = Color3.fromRGB(88, 45, 76),
+        Bg = Color3.fromRGB(14, 9, 13),
+        Sidebar = Color3.fromRGB(20, 12, 19),
+        Card = Color3.fromRGB(27, 16, 25),
+        Surface = Color3.fromRGB(39, 23, 36),
+        SurfaceHover = Color3.fromRGB(54, 31, 49),
+        Stroke = Color3.fromRGB(88, 46, 77),
         Accent = Color3.fromRGB(251, 113, 133),
         Accent2 = Color3.fromRGB(192, 132, 252),
         Text = Color3.fromRGB(252, 242, 248),
-        SubText = Color3.fromRGB(186, 150, 176),
+        SubText = Color3.fromRGB(188, 152, 178),
         Success = Color3.fromRGB(52, 211, 153),
         Danger = Color3.fromRGB(244, 63, 94),
     },
     ["Emerald Matrix"] = {
-        Bg = Color3.fromRGB(8, 15, 13),
-        Sidebar = Color3.fromRGB(11, 21, 18),
-        Card = Color3.fromRGB(15, 29, 25),
-        Surface = Color3.fromRGB(21, 41, 35),
-        SurfaceHover = Color3.fromRGB(28, 54, 46),
-        Stroke = Color3.fromRGB(39, 78, 66),
+        Bg = Color3.fromRGB(7, 13, 12),
+        Sidebar = Color3.fromRGB(10, 19, 17),
+        Card = Color3.fromRGB(14, 26, 23),
+        Surface = Color3.fromRGB(20, 38, 33),
+        SurfaceHover = Color3.fromRGB(28, 52, 45),
+        Stroke = Color3.fromRGB(40, 78, 66),
         Accent = Color3.fromRGB(16, 185, 129),
         Accent2 = Color3.fromRGB(34, 211, 238),
-        Text = Color3.fromRGB(236, 253, 245),
+        Text = Color3.fromRGB(238, 253, 246),
         SubText = Color3.fromRGB(142, 184, 168),
         Success = Color3.fromRGB(52, 211, 153),
         Danger = Color3.fromRGB(248, 113, 113),
     },
+    ["Monochrome Frost"] = {
+        Bg = Color3.fromRGB(10, 11, 14),
+        Sidebar = Color3.fromRGB(14, 16, 20),
+        Card = Color3.fromRGB(19, 22, 28),
+        Surface = Color3.fromRGB(27, 31, 40),
+        SurfaceHover = Color3.fromRGB(37, 42, 54),
+        Stroke = Color3.fromRGB(58, 66, 82),
+        Accent = Color3.fromRGB(226, 232, 240),
+        Accent2 = Color3.fromRGB(125, 211, 252),
+        Text = Color3.fromRGB(248, 250, 252),
+        SubText = Color3.fromRGB(148, 163, 184),
+        Success = Color3.fromRGB(52, 211, 153),
+        Danger = Color3.fromRGB(248, 113, 113),
+    },
 }
-HUB.ThemeOrder = { "Abyss Cyan", "Imperial Gold", "Crimson Pulse", "Emerald Matrix" }
+HUB.ThemeOrder = { "Abyss Cyan", "Obsidian Violet", "Imperial Gold", "Crimson Pulse", "Emerald Matrix", "Monochrome Frost" }
 HUB.ThemeName = "Abyss Cyan"
 
 local uiMake, uiTween, uiMakeDraggable, buildApexUiLibrary
@@ -562,24 +590,46 @@ do
         local backdrop = uiMake("Frame", {
             Size = UDim2.fromScale(1, 1),
             BackgroundColor3 = Color3.fromRGB(4, 6, 12),
-            BackgroundTransparency = 0.42,
+            BackgroundTransparency = 0.36,
             BorderSizePixel = 0,
         }, gui)
 
         local card = uiMake("Frame", {
             AnchorPoint = Vector2.new(0.5, 0.5),
             Position = UDim2.fromScale(0.5, 0.5),
-            Size = UDim2.fromOffset(448, 248),
+            Size = UDim2.fromOffset(468, 268),
             BackgroundColor3 = theme.Bg,
+            BackgroundTransparency = 0.03,
             BorderSizePixel = 0,
+            ClipsDescendants = true,
         }, backdrop)
-        uiMake("UICorner", { CornerRadius = UDim.new(0, 18) }, card)
-        local cardScale = uiMake("UIScale", { Scale = 0.88 }, card)
-        local borderStroke = uiMake("UIStroke", { Thickness = 1.6, Color = Color3.new(1, 1, 1), Transparency = 0.15 }, card)
+        uiMake("UICorner", { CornerRadius = UDim.new(0, 20) }, card)
+        local cardScale = uiMake("UIScale", { Scale = 0.86 }, card)
+        local borderStroke = uiMake("UIStroke", { Thickness = 1.6, Color = Color3.new(1, 1, 1), Transparency = 0.12 }, card)
         local borderGrad = uiMake("UIGradient", {
             Rotation = 35,
             Color = ColorSequence.new(theme.Accent, theme.Accent2),
         }, borderStroke)
+
+        -- Soft Ambient Aurora Wash at top of card
+        local auraWash = uiMake("Frame", {
+            Size = UDim2.new(1, 0, 0, 120),
+            BackgroundColor3 = theme.Accent,
+            BackgroundTransparency = 0.88,
+            BorderSizePixel = 0,
+        }, card)
+        local auraGrad = uiMake("UIGradient", {
+            Rotation = 90,
+            Color = ColorSequence.new(theme.Accent, theme.Accent2),
+        }, auraWash)
+        if NumberSequence and NumberSequenceKeypoint then
+            pcall(function()
+                auraGrad.Transparency = NumberSequence.new({
+                    NumberSequenceKeypoint.new(0, 0.72),
+                    NumberSequenceKeypoint.new(1, 1),
+                })
+            end)
+        end
 
         local topAccent = uiMake("Frame", {
             Size = UDim2.new(1, 0, 0, 3),
@@ -589,25 +639,35 @@ do
         uiMake("UIGradient", { Color = ColorSequence.new(theme.Accent, theme.Accent2) }, topAccent)
 
         local emblem = uiMake("Frame", {
-            Position = UDim2.fromOffset(24, 26),
-            Size = UDim2.fromOffset(50, 50),
+            Position = UDim2.fromOffset(26, 26),
+            Size = UDim2.fromOffset(54, 54),
             BackgroundColor3 = Color3.new(1, 1, 1),
             BorderSizePixel = 0,
         }, card)
-        uiMake("UICorner", { CornerRadius = UDim.new(0, 14) }, emblem)
+        uiMake("UICorner", { CornerRadius = UDim.new(0, 15) }, emblem)
         uiMake("UIGradient", { Rotation = 45, Color = ColorSequence.new(theme.Accent, theme.Accent2) }, emblem)
-        uiMake("TextLabel", {
-            Size = UDim2.fromScale(1, 1),
-            BackgroundTransparency = 1,
-            Text = "✦",
-            Font = Enum.Font.GothamBlack,
-            TextSize = 26,
-            TextColor3 = Color3.fromRGB(10, 14, 24),
+        local emblemRing = uiMake("UIStroke", { Thickness = 1.5, Color = Color3.new(1, 1, 1), Transparency = 0.55 }, emblem)
+        local emblemMark = uiMake("Frame", {
+            AnchorPoint = Vector2.new(0.5, 0.5),
+            Position = UDim2.fromScale(0.5, 0.5),
+            Size = UDim2.fromOffset(22, 22),
+            Rotation = 45,
+            BackgroundColor3 = Color3.fromRGB(9, 13, 22),
+            BorderSizePixel = 0,
         }, emblem)
+        uiMake("UICorner", { CornerRadius = UDim.new(0, 6) }, emblemMark)
+        local emblemInner = uiMake("Frame", {
+            AnchorPoint = Vector2.new(0.5, 0.5),
+            Position = UDim2.fromScale(0.5, 0.5),
+            Size = UDim2.fromOffset(8, 8),
+            BackgroundColor3 = theme.Accent,
+            BorderSizePixel = 0,
+        }, emblemMark)
+        uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, emblemInner)
 
         uiMake("TextLabel", {
-            Position = UDim2.fromOffset(88, 28),
-            Size = UDim2.new(1, -112, 0, 24),
+            Position = UDim2.fromOffset(94, 28),
+            Size = UDim2.new(1, -120, 0, 24),
             BackgroundTransparency = 1,
             Text = "STEAL AN EGG // APEX",
             Font = Enum.Font.GothamBlack,
@@ -617,25 +677,25 @@ do
         }, card)
 
         local pill = uiMake("Frame", {
-            Position = UDim2.fromOffset(88, 56),
-            Size = UDim2.fromOffset(186, 20),
+            Position = UDim2.fromOffset(94, 57),
+            Size = UDim2.fromOffset(204, 22),
             BackgroundColor3 = theme.Surface,
             BorderSizePixel = 0,
         }, card)
         uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, pill)
-        uiMake("UIStroke", { Thickness = 1, Color = theme.Stroke, Transparency = 0.2 }, pill)
+        uiMake("UIStroke", { Thickness = 1, Color = theme.Accent, Transparency = 0.6 }, pill)
         uiMake("TextLabel", {
             Size = UDim2.fromScale(1, 1),
             BackgroundTransparency = 1,
-            Text = "v" .. HUB.Version .. "  •  NATIVE STANDALONE",
+            Text = "v" .. HUB.Version .. "  •  OBSIDIAN AURORA",
             Font = Enum.Font.GothamBold,
             TextSize = 10,
             TextColor3 = theme.Accent,
         }, pill)
 
         local stepTitle = uiMake("TextLabel", {
-            Position = UDim2.fromOffset(26, 102),
-            Size = UDim2.new(1, -130, 0, 20),
+            Position = UDim2.fromOffset(28, 108),
+            Size = UDim2.new(1, -134, 0, 20),
             BackgroundTransparency = 1,
             Text = "Booting Apex Core...",
             Font = Enum.Font.GothamBold,
@@ -646,30 +706,31 @@ do
 
         local pctLbl = uiMake("TextLabel", {
             AnchorPoint = Vector2.new(1, 0),
-            Position = UDim2.new(1, -26, 0, 102),
+            Position = UDim2.new(1, -28, 0, 108),
             Size = UDim2.fromOffset(90, 20),
             BackgroundTransparency = 1,
             Text = "0%",
             Font = Enum.Font.GothamBlack,
-            TextSize = 14,
+            TextSize = 15,
             TextColor3 = theme.Accent,
             TextXAlignment = Enum.TextXAlignment.Right,
         }, card)
 
         local detailLbl = uiMake("TextLabel", {
-            Position = UDim2.fromOffset(26, 124),
-            Size = UDim2.new(1, -52, 0, 18),
+            Position = UDim2.fromOffset(28, 130),
+            Size = UDim2.new(1, -56, 0, 18),
             BackgroundTransparency = 1,
-            Text = "Self-contained engine • Zero external fetches",
+            Text = "Self-contained Obsidian engine • Zero external fetches",
             Font = Enum.Font.Gotham,
             TextSize = 12,
             TextColor3 = theme.SubText,
             TextXAlignment = Enum.TextXAlignment.Left,
+            TextTruncate = Enum.TextTruncate.AtEnd,
         }, card)
 
         local track = uiMake("Frame", {
-            Position = UDim2.fromOffset(26, 156),
-            Size = UDim2.new(1, -52, 0, 10),
+            Position = UDim2.fromOffset(28, 160),
+            Size = UDim2.new(1, -56, 0, 8),
             BackgroundColor3 = theme.Surface,
             BorderSizePixel = 0,
             ClipsDescendants = true,
@@ -683,16 +744,34 @@ do
         uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, fill)
         uiMake("UIGradient", { Color = ColorSequence.new(theme.Accent, theme.Accent2) }, fill)
 
-        local sep = uiMake("Frame", {
-            Position = UDim2.new(0, 26, 1, -52),
-            Size = UDim2.new(1, -52, 0, 1),
+        -- 5 Stage Timeline Pills
+        local stepDots = {}
+        local dotsRow = uiMake("Frame", {
+            Position = UDim2.fromOffset(28, 178),
+            Size = UDim2.new(1, -56, 0, 6),
+            BackgroundTransparency = 1,
+        }, card)
+        uiMake("UIListLayout", { FillDirection = Enum.FillDirection.Horizontal, Padding = UDim.new(0, 6) }, dotsRow)
+        for i = 1, 5 do
+            local seg = uiMake("Frame", {
+                Size = UDim2.new(0.2, -5, 1, 0),
+                BackgroundColor3 = theme.Surface,
+                BorderSizePixel = 0,
+            }, dotsRow)
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, seg)
+            stepDots[i] = seg
+        end
+
+        uiMake("Frame", {
+            Position = UDim2.new(0, 28, 1, -50),
+            Size = UDim2.new(1, -56, 0, 1),
             BackgroundColor3 = theme.Stroke,
-            BackgroundTransparency = 0.4,
+            BackgroundTransparency = 0.45,
             BorderSizePixel = 0,
         }, card)
         local playerName = localPlayer and localPlayer.DisplayName or "Player"
         uiMake("TextLabel", {
-            Position = UDim2.new(0, 26, 1, -40),
+            Position = UDim2.new(0, 28, 1, -38),
             Size = UDim2.new(0.6, 0, 0, 20),
             BackgroundTransparency = 1,
             Text = "Welcome, " .. tostring(playerName),
@@ -700,25 +779,26 @@ do
             TextSize = 12,
             TextColor3 = theme.SubText,
             TextXAlignment = Enum.TextXAlignment.Left,
+            TextTruncate = Enum.TextTruncate.AtEnd,
         }, card)
         local badgeLbl = uiMake("TextLabel", {
             AnchorPoint = Vector2.new(1, 0),
-            Position = UDim2.new(1, -26, 1, -40),
-            Size = UDim2.fromOffset(100, 20),
+            Position = UDim2.new(1, -28, 1, -38),
+            Size = UDim2.fromOffset(110, 20),
             BackgroundTransparency = 1,
             Text = "STAGE 0 / 5",
             Font = Enum.Font.GothamBold,
             TextSize = 11,
-            TextColor3 = theme.SubText,
+            TextColor3 = theme.Accent,
             TextXAlignment = Enum.TextXAlignment.Right,
         }, card)
 
-        uiTween(cardScale, 0.24, { Scale = 1 }, Enum.EasingStyle.Back)
+        uiTween(cardScale, 0.26, { Scale = 1 }, Enum.EasingStyle.Back)
 
         local alive = true
         local spinConn = HUB.Connect(RunService.RenderStepped, function(dt)
             if alive and borderGrad and borderGrad.Parent then
-                borderGrad.Rotation = (borderGrad.Rotation + (tonumber(dt) or 0.016) * 80) % 360
+                borderGrad.Rotation = (borderGrad.Rotation + (tonumber(dt) or 0.016) * 85) % 360
             end
         end)
 
@@ -736,7 +816,11 @@ do
                 badgeLbl.Text = tostring(stageBadge)
             end
             pctLbl.Text = tostring(math.floor(clamped * 100 + 0.5)) .. "%"
-            uiTween(fill, 0.18, { Size = UDim2.fromScale(math.max(0.04, clamped), 1) })
+            uiTween(fill, 0.2, { Size = UDim2.fromScale(math.max(0.05, clamped), 1) })
+            local lit = math.max(1, math.floor(clamped * 5 + 0.2))
+            for idx, dot in ipairs(stepDots) do
+                dot.BackgroundColor3 = idx <= lit and theme.Accent or theme.Surface
+            end
             task.wait(0.14)
         end
 
@@ -770,21 +854,149 @@ do
         return ctrl
     end
 
-    -- Modular ApexUI Library Builders (each helper <= 45 locals)
+    -- Modular Obsidian Aurora UI Helpers (each <= 45 locals)
     local function uiStyleStroke(inst, themeState, accent)
-        local stroke = uiMake("UIStroke", {
-            Thickness = 1,
+        return uiMake("UIStroke", {
+            Thickness = accent and 1.25 or 1,
             Color = accent and themeState.Accent or themeState.Stroke,
-            Transparency = accent and 0.25 or 0.35,
+            Transparency = accent and 0.2 or 0.45,
         }, inst)
-        return stroke
+    end
+
+    local function uiBindHover(btn, onHover)
+        if not btn then
+            return
+        end
+        HUB.Connect(btn.MouseEnter, function()
+            pcall(onHover, true)
+        end)
+        HUB.Connect(btn.MouseLeave, function()
+            pcall(onHover, false)
+        end)
+    end
+
+    -- Pure geometric vector glyphs for sidebar icon wells (zero Unicode/emoji risk)
+    local function uiDrawTabGlyph(holder, tabName, color)
+        local parts = {}
+        local function addPart(props)
+            local p = uiMake("Frame", props, holder)
+            table.insert(parts, p)
+            return p
+        end
+        if tabName == "Farm" then
+            local d = addPart({
+                AnchorPoint = Vector2.new(0.5, 0.5),
+                Position = UDim2.fromScale(0.5, 0.5),
+                Size = UDim2.fromOffset(9, 9),
+                Rotation = 45,
+                BackgroundColor3 = color,
+                BorderSizePixel = 0,
+                ZIndex = 6,
+            })
+            uiMake("UICorner", { CornerRadius = UDim.new(0, 2) }, d)
+        elseif tabName == "Player" then
+            for i, h in ipairs({ 7, 11, 7 }) do
+                local b = addPart({
+                    AnchorPoint = Vector2.new(0.5, 0.5),
+                    Position = UDim2.new(0.24 + (i - 1) * 0.26, 0, 0.5, 0),
+                    Size = UDim2.fromOffset(3, h),
+                    BackgroundColor3 = color,
+                    BorderSizePixel = 0,
+                    ZIndex = 6,
+                })
+                uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, b)
+            end
+        elseif tabName == "Predictor" then
+            local ring = uiMake("Frame", {
+                AnchorPoint = Vector2.new(0.5, 0.5),
+                Position = UDim2.fromScale(0.5, 0.5),
+                Size = UDim2.fromOffset(11, 11),
+                BackgroundTransparency = 1,
+                ZIndex = 6,
+            }, holder)
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, ring)
+            local st = uiMake("UIStroke", { Thickness = 1.6, Color = color }, ring)
+            local core = addPart({
+                AnchorPoint = Vector2.new(0.5, 0.5),
+                Position = UDim2.fromScale(0.5, 0.5),
+                Size = UDim2.fromOffset(4, 4),
+                BackgroundColor3 = color,
+                BorderSizePixel = 0,
+                ZIndex = 6,
+            })
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, core)
+            return function(c)
+                st.Color = c
+                core.BackgroundColor3 = c
+            end
+        elseif tabName == "Progress" then
+            for i, h in ipairs({ 5, 8, 12 }) do
+                local b = addPart({
+                    AnchorPoint = Vector2.new(0, 1),
+                    Position = UDim2.new(0.18 + (i - 1) * 0.25, 0, 0.82, 0),
+                    Size = UDim2.fromOffset(3, h),
+                    BackgroundColor3 = color,
+                    BorderSizePixel = 0,
+                    ZIndex = 6,
+                })
+                uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, b)
+            end
+        elseif tabName == "Server" then
+            for _, pos in ipairs({ { 0.34, 0.34 }, { 0.66, 0.34 }, { 0.34, 0.66 }, { 0.66, 0.66 } }) do
+                local d = addPart({
+                    AnchorPoint = Vector2.new(0.5, 0.5),
+                    Position = UDim2.fromScale(pos[1], pos[2]),
+                    Size = UDim2.fromOffset(4, 4),
+                    BackgroundColor3 = color,
+                    BorderSizePixel = 0,
+                    ZIndex = 6,
+                })
+                uiMake("UICorner", { CornerRadius = UDim.new(0, 1) }, d)
+            end
+        elseif tabName == "Misc" then
+            for _, py in ipairs({ 0.36, 0.64 }) do
+                local l = addPart({
+                    AnchorPoint = Vector2.new(0.5, 0.5),
+                    Position = UDim2.fromScale(0.5, py),
+                    Size = UDim2.fromOffset(11, 2),
+                    BackgroundColor3 = color,
+                    BorderSizePixel = 0,
+                    ZIndex = 6,
+                })
+                uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, l)
+            end
+        else
+            local c = addPart({
+                AnchorPoint = Vector2.new(0.5, 0.5),
+                Position = UDim2.fromScale(0.5, 0.32),
+                Size = UDim2.fromOffset(3, 3),
+                BackgroundColor3 = color,
+                BorderSizePixel = 0,
+                ZIndex = 6,
+            })
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, c)
+            local s = addPart({
+                AnchorPoint = Vector2.new(0.5, 0),
+                Position = UDim2.fromScale(0.5, 0.46),
+                Size = UDim2.fromOffset(3, 7),
+                BackgroundColor3 = color,
+                BorderSizePixel = 0,
+                ZIndex = 6,
+            })
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, s)
+        end
+        return function(c)
+            for _, p in ipairs(parts) do
+                p.BackgroundColor3 = c
+            end
+        end
     end
 
     local function uiCreateNotifier(rootGui, lib)
         local container = uiMake("Frame", {
             AnchorPoint = Vector2.new(1, 1),
-            Position = UDim2.new(1, -18, 1, -18),
-            Size = UDim2.fromOffset(316, 400),
+            Position = UDim2.new(1, -20, 1, -20),
+            Size = UDim2.fromOffset(324, 400),
             BackgroundTransparency = 1,
             ZIndex = 90,
         }, rootGui)
@@ -800,9 +1012,10 @@ do
             local th = uiCurrentTheme()
             duration = math.clamp(tonumber(duration) or 4, 1.5, 12)
             local toast = uiMake("Frame", {
-                Size = UDim2.fromOffset(308, 0),
+                Size = UDim2.fromOffset(316, 0),
                 AutomaticSize = Enum.AutomaticSize.Y,
                 BackgroundColor3 = th.Card,
+                BackgroundTransparency = 0.04,
                 BorderSizePixel = 0,
                 ClipsDescendants = true,
                 ZIndex = 91,
@@ -810,16 +1023,26 @@ do
             uiMake("UICorner", { CornerRadius = UDim.new(0, 12) }, toast)
             uiStyleStroke(toast, th, true)
 
-            uiMake("Frame", {
+            local stripe = uiMake("Frame", {
                 Size = UDim2.new(0, 4, 1, 0),
+                BackgroundColor3 = Color3.new(1, 1, 1),
+                BorderSizePixel = 0,
+                ZIndex = 92,
+            }, toast)
+            uiMake("UIGradient", { Rotation = 90, Color = ColorSequence.new(th.Accent, th.Accent2) }, stripe)
+
+            local dot = uiMake("Frame", {
+                Position = UDim2.fromOffset(14, 12),
+                Size = UDim2.fromOffset(7, 7),
                 BackgroundColor3 = th.Accent,
                 BorderSizePixel = 0,
                 ZIndex = 92,
             }, toast)
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, dot)
 
             uiMake("TextLabel", {
-                Position = UDim2.fromOffset(14, 9),
-                Size = UDim2.new(1, -24, 0, 17),
+                Position = UDim2.fromOffset(26, 8),
+                Size = UDim2.new(1, -36, 0, 17),
                 BackgroundTransparency = 1,
                 Text = tostring(title or "Notice"),
                 Font = Enum.Font.GothamBold,
@@ -1056,11 +1279,11 @@ do
                         local chk = uiMake("TextLabel", {
                             AnchorPoint = Vector2.new(1, 0.5),
                             Position = UDim2.new(1, -8, 0.5, 0),
-                            Size = UDim2.fromOffset(18, 18),
+                            Size = UDim2.fromOffset(26, 18),
                             BackgroundTransparency = 1,
-                            Text = sel and "✓" or "",
-                            Font = Enum.Font.GothamBlack,
-                            TextSize = 13,
+                            Text = sel and "ON" or "",
+                            Font = Enum.Font.GothamBold,
+                            TextSize = 10,
                             TextColor3 = th.Accent,
                             ZIndex = 75,
                         }, btn)
@@ -1074,7 +1297,7 @@ do
                                 btn.BackgroundColor3 = nowSel and th.SurfaceHover or th.Surface
                                 btn.BackgroundTransparency = nowSel and 0 or 0.35
                                 txt.TextColor3 = nowSel and th.Accent or th.Text
-                                chk.Text = nowSel and "✓" or ""
+                                chk.Text = nowSel and "ON" or ""
                             end
                         end)
                     end
@@ -1103,46 +1326,64 @@ do
         local th = uiCurrentTheme()
         local dock = uiMake("Frame", {
             Position = UDim2.new(0, 18, 0.5, -90),
-            Size = UDim2.fromOffset(186, 40),
+            Size = UDim2.fromOffset(204, 44),
             AutomaticSize = Enum.AutomaticSize.Y,
             BackgroundColor3 = th.Bg,
-            BackgroundTransparency = 0.08,
+            BackgroundTransparency = 0.04,
             BorderSizePixel = 0,
+            ClipsDescendants = true,
             Visible = false,
             ZIndex = 45,
         }, rootGui)
-        uiMake("UICorner", { CornerRadius = UDim.new(0, 12) }, dock)
+        uiMake("UICorner", { CornerRadius = UDim.new(0, 14) }, dock)
         local dockStroke = uiStyleStroke(dock, th, true)
 
+        local topBar = uiMake("Frame", {
+            Size = UDim2.new(1, 0, 0, 2),
+            BackgroundColor3 = Color3.new(1, 1, 1),
+            BorderSizePixel = 0,
+            ZIndex = 47,
+        }, dock)
+        local topGrad = uiMake("UIGradient", { Color = ColorSequence.new(th.Accent, th.Accent2) }, topBar)
+
         local head = uiMake("Frame", {
-            Size = UDim2.new(1, 0, 0, 28),
+            Position = UDim2.fromOffset(0, 2),
+            Size = UDim2.new(1, 0, 0, 30),
             BackgroundColor3 = th.Sidebar,
             BorderSizePixel = 0,
             ZIndex = 46,
         }, dock)
-        uiMake("UICorner", { CornerRadius = UDim.new(0, 12) }, head)
+        local headDot = uiMake("Frame", {
+            AnchorPoint = Vector2.new(0, 0.5),
+            Position = UDim2.new(0, 10, 0.5, 0),
+            Size = UDim2.fromOffset(6, 6),
+            BackgroundColor3 = th.Accent,
+            BorderSizePixel = 0,
+            ZIndex = 47,
+        }, head)
+        uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, headDot)
         local headTitle = uiMake("TextLabel", {
-            Position = UDim2.fromOffset(10, 0),
-            Size = UDim2.new(1, -20, 1, 0),
+            Position = UDim2.fromOffset(22, 0),
+            Size = UDim2.new(1, -30, 1, 0),
             BackgroundTransparency = 1,
-            Text = "📌 QUICK DOCK",
-            Font = Enum.Font.GothamBold,
+            Text = "QUICK DOCK",
+            Font = Enum.Font.GothamBlack,
             TextSize = 11,
-            TextColor3 = th.Accent,
+            TextColor3 = th.Text,
             TextXAlignment = Enum.TextXAlignment.Left,
             ZIndex = 47,
         }, head)
         uiMakeDraggable(head, dock)
 
         local body = uiMake("Frame", {
-            Position = UDim2.fromOffset(6, 32),
-            Size = UDim2.new(1, -12, 0, 0),
+            Position = UDim2.fromOffset(8, 36),
+            Size = UDim2.new(1, -16, 0, 0),
             AutomaticSize = Enum.AutomaticSize.Y,
             BackgroundTransparency = 1,
             ZIndex = 46,
         }, dock)
-        uiMake("UIListLayout", { Padding = UDim.new(0, 4), SortOrder = Enum.SortOrder.LayoutOrder }, body)
-        uiMake("UIPadding", { PaddingBottom = UDim.new(0, 8) }, dock)
+        uiMake("UIListLayout", { Padding = UDim.new(0, 5), SortOrder = Enum.SortOrder.LayoutOrder }, body)
+        uiMake("UIPadding", { PaddingBottom = UDim.new(0, 9) }, dock)
 
         local items = {}
         local function refresh()
@@ -1150,7 +1391,9 @@ do
             local cur = uiCurrentTheme()
             dock.BackgroundColor3 = cur.Bg
             head.BackgroundColor3 = cur.Sidebar
-            headTitle.TextColor3 = cur.Accent
+            headDot.BackgroundColor3 = cur.Accent
+            headTitle.TextColor3 = cur.Text
+            topGrad.Color = ColorSequence.new(cur.Accent, cur.Accent2)
             dockStroke.Color = cur.Accent
             for _, entry in pairs(items) do
                 if entry.Frame and entry.Frame.Parent then
@@ -1243,19 +1486,19 @@ do
         local isSub = subOf ~= nil
         local hasNote = type(note) == "string" and note ~= ""
         local row = uiMake("Frame", {
-            Size = UDim2.new(1, 0, 0, hasNote and 54 or 40),
+            Size = UDim2.new(1, 0, 0, hasNote and 56 or 42),
             AutomaticSize = hasNote and Enum.AutomaticSize.Y or Enum.AutomaticSize.None,
             BackgroundColor3 = th.Surface,
-            BackgroundTransparency = isSub and 0.38 or 0.14,
+            BackgroundTransparency = isSub and 0.42 or 0.12,
             BorderSizePixel = 0,
         }, parent)
-        uiMake("UICorner", { CornerRadius = UDim.new(0, 9) }, row)
+        uiMake("UICorner", { CornerRadius = UDim.new(0, 10) }, row)
         local stroke = uiStyleStroke(row, th, false)
 
         if isSub then
             local bar = uiMake("Frame", {
-                Position = UDim2.fromOffset(6, 7),
-                Size = UDim2.new(0, 2, 1, -14),
+                Position = UDim2.fromOffset(7, 8),
+                Size = UDim2.new(0, 2, 1, -16),
                 BackgroundColor3 = th.Accent,
                 BackgroundTransparency = 0.25,
                 BorderSizePixel = 0,
@@ -1263,10 +1506,10 @@ do
             uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, bar)
         end
 
-        local leftPad = isSub and 16 or 12
+        local leftPad = isSub and 17 or 13
         local titleLbl = uiMake("TextLabel", {
-            Position = UDim2.fromOffset(leftPad, hasNote and 7 or 0),
-            Size = UDim2.new(0.55, -leftPad, 0, hasNote and 18 or 40),
+            Position = UDim2.fromOffset(leftPad, hasNote and 8 or 0),
+            Size = UDim2.new(0.56, -leftPad, 0, hasNote and 18 or 42),
             BackgroundTransparency = 1,
             Text = tostring(name or "Option"),
             Font = Enum.Font.GothamSemibold,
@@ -1279,7 +1522,7 @@ do
         local noteLbl = nil
         if hasNote then
             noteLbl = uiMake("TextLabel", {
-                Position = UDim2.fromOffset(leftPad, 25),
+                Position = UDim2.fromOffset(leftPad, 27),
                 Size = UDim2.new(0.62, -leftPad, 0, 0),
                 AutomaticSize = Enum.AutomaticSize.Y,
                 BackgroundTransparency = 1,
@@ -1290,8 +1533,15 @@ do
                 TextColor3 = th.SubText,
                 TextXAlignment = Enum.TextXAlignment.Left,
             }, row)
-            uiMake("UIPadding", { PaddingBottom = UDim.new(0, 8) }, row)
+            uiMake("UIPadding", { PaddingBottom = UDim.new(0, 9) }, row)
         end
+
+        uiBindHover(row, function(hover)
+            local t = uiCurrentTheme()
+            row.BackgroundColor3 = hover and t.SurfaceHover or t.Surface
+            stroke.Color = hover and t.Accent or t.Stroke
+            stroke.Transparency = hover and 0.55 or 0.45
+        end)
 
         table.insert(lib._themeHooks, function(t)
             row.BackgroundColor3 = t.Surface
@@ -1452,11 +1702,11 @@ do
                 local pinBtn = uiMake("TextButton", {
                     AnchorPoint = Vector2.new(1, 0.5),
                     Position = UDim2.new(1, -110, 0.5, 0),
-                    Size = UDim2.fromOffset(22, 22),
+                    Size = UDim2.fromOffset(30, 22),
                     BackgroundColor3 = th.Card,
-                    Text = "📌",
-                    Font = Enum.Font.Gotham,
-                    TextSize = 11,
+                    Text = "PIN",
+                    Font = Enum.Font.GothamBold,
+                    TextSize = 9,
                     TextColor3 = th.SubText,
                     AutoButtonColor = false,
                     BorderSizePixel = 0,
@@ -1480,18 +1730,19 @@ do
                 local pill = uiMake("TextButton", {
                     AnchorPoint = Vector2.new(1, 0.5),
                     Position = UDim2.new(1, -10, 0.5, 0),
-                    Size = UDim2.fromOffset(44, 22),
+                    Size = UDim2.fromOffset(42, 22),
                     BackgroundColor3 = th.Card,
                     Text = "",
                     AutoButtonColor = false,
                     BorderSizePixel = 0,
                 }, row)
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, pill)
+                local pillStroke = uiStyleStroke(pill, th, false)
                 local knob = uiMake("Frame", {
                     AnchorPoint = Vector2.new(0, 0.5),
                     Position = UDim2.new(0, 3, 0.5, 0),
                     Size = UDim2.fromOffset(16, 16),
-                    BackgroundColor3 = Color3.fromRGB(245, 248, 255),
+                    BackgroundColor3 = Color3.fromRGB(248, 250, 252),
                     BorderSizePixel = 0,
                 }, pill)
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, knob)
@@ -1500,6 +1751,8 @@ do
                 local function renderVisual()
                     local t = uiCurrentTheme()
                     pill.BackgroundColor3 = h.State.Value and t.Accent or t.Card
+                    pillStroke.Color = h.State.Value and t.Accent or t.Stroke
+                    pillStroke.Transparency = h.State.Value and 0.25 or 0.45
                     titleLbl.TextColor3 = h.State.Value and t.Text or (cfg.SubOf and t.SubText or t.Text)
                     uiTween(knob, 0.16, { Position = h.State.Value and UDim2.new(1, -19, 0.5, 0) or UDim2.new(0, 3, 0.5, 0) }, Enum.EasingStyle.Back)
                     local kb = lib.Keybinds[cfg.Name]
@@ -1648,10 +1901,11 @@ do
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, track)
                 local fill = uiMake("Frame", {
                     Size = UDim2.fromScale(0, 1),
-                    BackgroundColor3 = th.Accent,
+                    BackgroundColor3 = Color3.new(1, 1, 1),
                     BorderSizePixel = 0,
                 }, track)
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, fill)
+                local fillGrad = uiMake("UIGradient", { Color = ColorSequence.new(th.Accent, th.Accent2) }, fill)
                 local thumb = uiMake("Frame", {
                     AnchorPoint = Vector2.new(0.5, 0.5),
                     Position = UDim2.fromScale(0, 0.5),
@@ -1660,13 +1914,15 @@ do
                     BorderSizePixel = 0,
                 }, track)
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, thumb)
+                local thumbStroke = uiMake("UIStroke", { Thickness = 2, Color = th.Accent, Transparency = 0.15 }, thumb)
 
                 local h = { Name = cfg.Name, Kind = "slider", State = { Value = val }, _row = row }
                 local function render()
                     local t = uiCurrentTheme()
                     local ratio = maxV > minV and math.clamp((h.State.Value - minV) / (maxV - minV), 0, 1) or 0
                     fill.Size = UDim2.fromScale(ratio, 1)
-                    fill.BackgroundColor3 = t.Accent
+                    fillGrad.Color = ColorSequence.new(t.Accent, t.Accent2)
+                    thumbStroke.Color = t.Accent
                     thumb.Position = UDim2.fromScale(ratio, 0.5)
                     valBox.Text = tostring(h.State.Value) .. unit
                     valBox.TextColor3 = t.Accent
@@ -1754,9 +2010,9 @@ do
                     Position = UDim2.new(1, -8, 0.5, 0),
                     Size = UDim2.fromOffset(14, 14),
                     BackgroundTransparency = 1,
-                    Text = "▾",
+                    Text = "v",
                     Font = Enum.Font.GothamBold,
-                    TextSize = 12,
+                    TextSize = 11,
                     TextColor3 = th.SubText,
                 }, dropBtn)
 
@@ -1818,7 +2074,7 @@ do
                 end
 
                 HUB.Connect(dropBtn.MouseButton1Click, function()
-                    arrow.Text = "▴"
+                    arrow.Text = "^"
                     openPopover(dropBtn, 204, opts, isMulti,
                         function(opt)
                             if isMulti then
@@ -1848,7 +2104,7 @@ do
                             h:Set(map, true)
                         end,
                         function()
-                            arrow.Text = "▾"
+                            arrow.Text = "v"
                         end
                     )
                 end)
@@ -1870,8 +2126,8 @@ do
                 local btn = uiMake("TextButton", {
                     AnchorPoint = Vector2.new(1, 0.5),
                     Position = UDim2.new(1, -10, 0.5, 0),
-                    Size = UDim2.fromOffset(112, 26),
-                    BackgroundColor3 = th.Accent,
+                    Size = UDim2.fromOffset(116, 28),
+                    BackgroundColor3 = Color3.new(1, 1, 1),
                     Text = actionText,
                     Font = Enum.Font.GothamBold,
                     TextSize = 12,
@@ -1879,13 +2135,14 @@ do
                     AutoButtonColor = false,
                     BorderSizePixel = 0,
                 }, row)
-                uiMake("UICorner", { CornerRadius = UDim.new(0, 7) }, btn)
+                uiMake("UICorner", { CornerRadius = UDim.new(0, 8) }, btn)
+                local btnGrad = uiMake("UIGradient", { Color = ColorSequence.new(th.Accent, th.Accent2) }, btn)
 
                 local h = { Name = cfg.Name, Kind = "button", State = { Value = false }, _row = row }
                 local function fireAction()
                     local t = uiCurrentTheme()
-                    btn.Text = confirmText .. " ✓"
-                    btn.BackgroundColor3 = t.Success
+                    btn.Text = confirmText .. " OK"
+                    btnGrad.Color = ColorSequence.new(t.Success, t.Success)
                     if cfg.Callback then
                         cfg.Callback()
                     end
@@ -1893,7 +2150,7 @@ do
                         if btn and btn.Parent then
                             local curT = uiCurrentTheme()
                             btn.Text = actionText
-                            btn.BackgroundColor3 = curT.Accent
+                            btnGrad.Color = ColorSequence.new(curT.Accent, curT.Accent2)
                         end
                     end)
                 end
@@ -1908,7 +2165,7 @@ do
                     setPinned(cfg.Name, p, { Kind = "button", Fire = fireAction })
                 end
                 table.insert(lib._themeHooks, function(t)
-                    btn.BackgroundColor3 = t.Accent
+                    btnGrad.Color = ColorSequence.new(t.Accent, t.Accent2)
                 end)
                 table.insert(lib._searchItems, { Tab = tabCtx.Name, Section = sectionObj.Name, Name = cfg.Name, Row = row })
                 return h
@@ -2029,57 +2286,77 @@ do
         function lib:CreateWindow(cfg)
             local cam = workspace.CurrentCamera
             local vp = cam and cam.ViewportSize or { X = 1280, Y = 720 }
-            local baseScale = math.clamp(math.min((vp.X - 36) / 780, (vp.Y - 36) / 520, 1), 0.56, 1)
+            local baseScale = math.clamp(math.min((vp.X - 36) / 820, (vp.Y - 36) / 548, 1), 0.54, 1)
 
             local mainFrame = uiMake("Frame", {
                 AnchorPoint = Vector2.new(0.5, 0.5),
                 Position = UDim2.fromScale(0.5, 0.5),
-                Size = UDim2.fromOffset(780, 520),
+                Size = UDim2.fromOffset(820, 548),
                 BackgroundColor3 = th.Bg,
+                BackgroundTransparency = 0.03,
                 BorderSizePixel = 0,
                 Visible = false,
                 ClipsDescendants = true,
             }, rootGui)
-            uiMake("UICorner", { CornerRadius = UDim.new(0, 16) }, mainFrame)
+            uiMake("UICorner", { CornerRadius = UDim.new(0, 18) }, mainFrame)
             local mainScale = uiMake("UIScale", { Scale = baseScale * 0.92 }, mainFrame)
             local mainStroke = uiStyleStroke(mainFrame, th, true)
 
-            -- Top Header Bar
+            -- Top 2px Luminous Aurora Ribbon
+            local topRibbon = uiMake("Frame", {
+                Size = UDim2.new(1, 0, 0, 2),
+                BackgroundColor3 = Color3.new(1, 1, 1),
+                BorderSizePixel = 0,
+                ZIndex = 10,
+            }, mainFrame)
+            local ribbonGrad = uiMake("UIGradient", { Color = ColorSequence.new(th.Accent, th.Accent2) }, topRibbon)
+
+            -- Top Command Header Bar (54px)
             local header = uiMake("Frame", {
-                Size = UDim2.new(1, 0, 0, 52),
+                Position = UDim2.fromOffset(0, 2),
+                Size = UDim2.new(1, 0, 0, 54),
                 BackgroundColor3 = th.Sidebar,
                 BorderSizePixel = 0,
             }, mainFrame)
+            local headerGlow = uiMake("Frame", {
+                Size = UDim2.fromScale(1, 1),
+                BackgroundColor3 = Color3.new(1, 1, 1),
+                BackgroundTransparency = 0.94,
+                BorderSizePixel = 0,
+            }, header)
+            local headerGlowGrad = uiMake("UIGradient", { Color = ColorSequence.new(th.Accent, th.Accent2) }, headerGlow)
             uiMake("Frame", {
                 AnchorPoint = Vector2.new(0, 1),
                 Position = UDim2.fromScale(0, 1),
                 Size = UDim2.new(1, 0, 0, 1),
                 BackgroundColor3 = th.Stroke,
-                BackgroundTransparency = 0.4,
+                BackgroundTransparency = 0.35,
                 BorderSizePixel = 0,
             }, header)
             uiMakeDraggable(header, mainFrame)
 
             local logo = uiMake("Frame", {
                 Position = UDim2.fromOffset(14, 10),
-                Size = UDim2.fromOffset(32, 32),
+                Size = UDim2.fromOffset(34, 34),
                 BackgroundColor3 = Color3.new(1, 1, 1),
                 BorderSizePixel = 0,
             }, header)
-            uiMake("UICorner", { CornerRadius = UDim.new(0, 9) }, logo)
+            uiMake("UICorner", { CornerRadius = UDim.new(0, 10) }, logo)
             local logoGrad = uiMake("UIGradient", { Rotation = 45, Color = ColorSequence.new(th.Accent, th.Accent2) }, logo)
-            uiMake("TextLabel", {
-                Size = UDim2.fromScale(1, 1),
-                BackgroundTransparency = 1,
-                Text = "✦",
-                Font = Enum.Font.GothamBlack,
-                TextSize = 18,
-                TextColor3 = Color3.fromRGB(10, 14, 24),
+            uiMake("UIStroke", { Thickness = 1, Color = Color3.new(1, 1, 1), Transparency = 0.65 }, logo)
+            local logoMark = uiMake("Frame", {
+                AnchorPoint = Vector2.new(0.5, 0.5),
+                Position = UDim2.fromScale(0.5, 0.5),
+                Size = UDim2.fromOffset(13, 13),
+                Rotation = 45,
+                BackgroundColor3 = Color3.fromRGB(8, 11, 20),
+                BorderSizePixel = 0,
             }, logo)
+            uiMake("UICorner", { CornerRadius = UDim.new(0, 3) }, logoMark)
 
             local winTitle = uiMake("TextLabel", {
-                Position = UDim2.fromOffset(54, 8),
-                Size = UDim2.fromOffset(156, 18),
+                Position = UDim2.fromOffset(56, 8),
+                Size = UDim2.fromOffset(162, 18),
                 BackgroundTransparency = 1,
                 Text = "STEAL AN EGG",
                 Font = Enum.Font.GothamBlack,
@@ -2087,11 +2364,18 @@ do
                 TextColor3 = th.Text,
                 TextXAlignment = Enum.TextXAlignment.Left,
             }, header)
+            local liveDot = uiMake("Frame", {
+                Position = UDim2.fromOffset(57, 31),
+                Size = UDim2.fromOffset(6, 6),
+                BackgroundColor3 = th.Success,
+                BorderSizePixel = 0,
+            }, header)
+            uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, liveDot)
             local activeBadge = uiMake("TextLabel", {
-                Position = UDim2.fromOffset(54, 27),
-                Size = UDim2.fromOffset(156, 16),
+                Position = UDim2.fromOffset(67, 26),
+                Size = UDim2.fromOffset(152, 16),
                 BackgroundTransparency = 1,
-                Text = "v" .. HUB.Version .. "  •  0 Active",
+                Text = "v" .. HUB.Version .. "  •  0 ON",
                 Font = Enum.Font.GothamBold,
                 TextSize = 11,
                 TextColor3 = th.Accent,
@@ -2100,11 +2384,11 @@ do
 
             local searchBox = uiMake("TextBox", {
                 AnchorPoint = Vector2.new(0, 0.5),
-                Position = UDim2.new(0, 224, 0.5, 0),
-                Size = UDim2.new(1, -412, 0, 30),
+                Position = UDim2.new(0, 234, 0.5, 0),
+                Size = UDim2.new(1, -448, 0, 32),
                 BackgroundColor3 = th.Surface,
                 Text = "",
-                PlaceholderText = "🔍 Search toggles, sliders, settings...",
+                PlaceholderText = "Quick search commands, farms, shields...",
                 PlaceholderColor3 = th.SubText,
                 Font = Enum.Font.Gotham,
                 TextSize = 12,
@@ -2112,40 +2396,44 @@ do
                 ClearTextOnFocus = false,
                 BorderSizePixel = 0,
             }, header)
-            uiMake("UICorner", { CornerRadius = UDim.new(0, 8) }, searchBox)
-            uiMake("UIPadding", { PaddingLeft = UDim.new(0, 10), PaddingRight = UDim.new(0, 28) }, searchBox)
+            uiMake("UICorner", { CornerRadius = UDim.new(0, 9) }, searchBox)
+            uiMake("UIPadding", { PaddingLeft = UDim.new(0, 12), PaddingRight = UDim.new(0, 28) }, searchBox)
             local searchStroke = uiStyleStroke(searchBox, th, false)
 
-            local function mkHdrBtn(xOff, txt)
+            local function mkHdrBtn(xOff, txt, width)
                 local b = uiMake("TextButton", {
                     AnchorPoint = Vector2.new(1, 0.5),
                     Position = UDim2.new(1, xOff, 0.5, 0),
-                    Size = UDim2.fromOffset(30, 30),
+                    Size = UDim2.fromOffset(width or 32, 32),
                     BackgroundColor3 = th.Surface,
                     Text = txt,
                     Font = Enum.Font.GothamBold,
-                    TextSize = 14,
+                    TextSize = width and 10 or 13,
                     TextColor3 = th.Text,
                     AutoButtonColor = false,
                     BorderSizePixel = 0,
                 }, header)
-                uiMake("UICorner", { CornerRadius = UDim.new(0, 8) }, b)
+                uiMake("UICorner", { CornerRadius = UDim.new(0, 9) }, b)
                 uiStyleStroke(b, th, false)
+                uiBindHover(b, function(hov)
+                    local cur = uiCurrentTheme()
+                    b.BackgroundColor3 = hov and cur.SurfaceHover or cur.Surface
+                end)
                 return b
             end
-            local themeBtn = mkHdrBtn(-128, "🎨")
-            local dockBtn = mkHdrBtn(-92, "📌")
-            local minBtn = mkHdrBtn(-52, "—")
-            local hideBtn = mkHdrBtn(-14, "✕")
+            local themeBtn = mkHdrBtn(-146, "THEME", 46)
+            local dockBtn = mkHdrBtn(-96, "DOCK", 42)
+            local minBtn = mkHdrBtn(-52, "-", 32)
+            local hideBtn = mkHdrBtn(-14, "X", 32)
 
             -- Floating Launcher Pill (when minimized)
             local miniPill = uiMake("TextButton", {
-                Position = UDim2.new(0.5, -76, 0, 18),
-                Size = UDim2.fromOffset(152, 34),
+                Position = UDim2.new(0.5, -82, 0, 18),
+                Size = UDim2.fromOffset(164, 34),
                 BackgroundColor3 = th.Bg,
-                Text = "✦  Apex v" .. HUB.Version,
+                Text = "APEX  •  v" .. HUB.Version,
                 Font = Enum.Font.GothamBlack,
-                TextSize = 13,
+                TextSize = 12,
                 TextColor3 = th.Accent,
                 AutoButtonColor = false,
                 BorderSizePixel = 0,
@@ -2156,10 +2444,10 @@ do
             uiStyleStroke(miniPill, th, true)
             uiMakeDraggable(miniPill, miniPill)
 
-            -- Sidebar Rail
+            -- Navigation Sidebar Rail (188px)
             local sidebar = uiMake("Frame", {
-                Position = UDim2.fromOffset(0, 52),
-                Size = UDim2.new(0, 174, 1, -52),
+                Position = UDim2.fromOffset(0, 56),
+                Size = UDim2.new(0, 188, 1, -56),
                 BackgroundColor3 = th.Sidebar,
                 BorderSizePixel = 0,
             }, mainFrame)
@@ -2168,33 +2456,33 @@ do
                 Position = UDim2.fromScale(1, 0),
                 Size = UDim2.new(0, 1, 1, 0),
                 BackgroundColor3 = th.Stroke,
-                BackgroundTransparency = 0.45,
+                BackgroundTransparency = 0.4,
                 BorderSizePixel = 0,
             }, sidebar)
 
             local tabList = uiMake("ScrollingFrame", {
-                Position = UDim2.fromOffset(8, 10),
-                Size = UDim2.new(1, -16, 1, -78),
+                Position = UDim2.fromOffset(10, 12),
+                Size = UDim2.new(1, -20, 1, -86),
                 BackgroundTransparency = 1,
                 BorderSizePixel = 0,
                 ScrollBarThickness = 2,
                 AutomaticCanvasSize = Enum.AutomaticSize.Y,
                 CanvasSize = UDim2.new(0, 0, 0, 0),
             }, sidebar)
-            uiMake("UIListLayout", { Padding = UDim.new(0, 5), SortOrder = Enum.SortOrder.LayoutOrder }, tabList)
+            uiMake("UIListLayout", { Padding = UDim.new(0, 6), SortOrder = Enum.SortOrder.LayoutOrder }, tabList)
 
             local playerCard = uiMake("Frame", {
                 AnchorPoint = Vector2.new(0, 1),
-                Position = UDim2.new(0, 10, 1, -10),
-                Size = UDim2.new(1, -20, 0, 50),
+                Position = UDim2.new(0, 10, 1, -12),
+                Size = UDim2.new(1, -20, 0, 58),
                 BackgroundColor3 = th.Card,
                 BorderSizePixel = 0,
             }, sidebar)
-            uiMake("UICorner", { CornerRadius = UDim.new(0, 10) }, playerCard)
-            uiStyleStroke(playerCard, th, false)
+            uiMake("UICorner", { CornerRadius = UDim.new(0, 12) }, playerCard)
+            local playerStroke = uiStyleStroke(playerCard, th, false)
             uiMake("TextLabel", {
-                Position = UDim2.fromOffset(10, 7),
-                Size = UDim2.new(1, -20, 0, 16),
+                Position = UDim2.fromOffset(11, 8),
+                Size = UDim2.new(1, -22, 0, 16),
                 BackgroundTransparency = 1,
                 Text = localPlayer and localPlayer.DisplayName or "Player",
                 Font = Enum.Font.GothamBold,
@@ -2204,8 +2492,8 @@ do
                 TextTruncate = Enum.TextTruncate.AtEnd,
             }, playerCard)
             local timeLbl = uiMake("TextLabel", {
-                Position = UDim2.fromOffset(10, 25),
-                Size = UDim2.new(1, -20, 0, 16),
+                Position = UDim2.fromOffset(11, 25),
+                Size = UDim2.new(1, -22, 0, 14),
                 BackgroundTransparency = 1,
                 Text = "Session: 0:00",
                 Font = Enum.Font.Gotham,
@@ -2213,18 +2501,28 @@ do
                 TextColor3 = th.SubText,
                 TextXAlignment = Enum.TextXAlignment.Left,
             }, playerCard)
+            local shieldHint = uiMake("TextLabel", {
+                Position = UDim2.fromOffset(11, 39),
+                Size = UDim2.new(1, -22, 0, 13),
+                BackgroundTransparency = 1,
+                Text = "SHIELD ACTIVE  •  RCtrl",
+                Font = Enum.Font.GothamBold,
+                TextSize = 9,
+                TextColor3 = th.Success,
+                TextXAlignment = Enum.TextXAlignment.Left,
+            }, playerCard)
 
             -- Content Area & Global Search View
             local contentArea = uiMake("Frame", {
-                Position = UDim2.fromOffset(174, 52),
-                Size = UDim2.new(1, -174, 1, -52),
+                Position = UDim2.fromOffset(188, 56),
+                Size = UDim2.new(1, -188, 1, -56),
                 BackgroundTransparency = 1,
                 ClipsDescendants = true,
             }, mainFrame)
 
             local searchScroll = uiMake("ScrollingFrame", {
-                Position = UDim2.fromOffset(12, 10),
-                Size = UDim2.new(1, -24, 1, -20),
+                Position = UDim2.fromOffset(14, 12),
+                Size = UDim2.new(1, -28, 1, -24),
                 BackgroundTransparency = 1,
                 BorderSizePixel = 0,
                 ScrollBarThickness = 4,
@@ -2233,7 +2531,7 @@ do
                 CanvasSize = UDim2.new(0, 0, 0, 0),
                 Visible = false,
             }, contentArea)
-            uiMake("UIListLayout", { Padding = UDim.new(0, 6), SortOrder = Enum.SortOrder.LayoutOrder }, searchScroll)
+            uiMake("UIListLayout", { Padding = UDim.new(0, 7), SortOrder = Enum.SortOrder.LayoutOrder }, searchScroll)
 
             local winObj = {
                 MainFrame = mainFrame,
@@ -2242,6 +2540,9 @@ do
                 BaseScale = baseScale,
                 Tabs = {},
                 ActiveTab = nil,
+                BentoWallet = nil,
+                BentoPen = nil,
+                BentoCycle = nil,
             }
 
             function winObj.SyncActiveHeader()
@@ -2255,7 +2556,10 @@ do
                         end
                     end
                 end
-                activeBadge.Text = string.format("v%s  •  %d Active", HUB.Version, total)
+                activeBadge.Text = string.format("v%s  •  %d ON", HUB.Version, total)
+                if miniPill.Visible or true then
+                    miniPill.Text = string.format("APEX  •  %d ON", total)
+                end
             end
 
             function winObj:SetVisible(visible, minimized)
@@ -2278,16 +2582,6 @@ do
                 lib:Destroy()
             end
 
-            local tabIcons = {
-                Farm = "⚡",
-                Player = "🛡",
-                Predictor = "🔮",
-                Progress = "📈",
-                Server = "🌐",
-                Misc = "⚙",
-                Discord = "◈",
-            }
-
             local function activateTab(targetTab)
                 winObj.ActiveTab = targetTab
                 local t = uiCurrentTheme()
@@ -2295,9 +2589,13 @@ do
                     local isAct = tb == targetTab
                     tb._page.Visible = isAct and not searchScroll.Visible
                     tb._btn.BackgroundColor3 = isAct and t.Surface or t.Card
-                    tb._btn.BackgroundTransparency = isAct and 0 or 0.5
+                    tb._btn.BackgroundTransparency = isAct and 0.08 or 0.65
                     tb._bar.Visible = isAct
                     tb._title.TextColor3 = isAct and t.Accent or t.Text
+                    if tb._iconBox and tb._syncGlyph then
+                        tb._iconBox.BackgroundColor3 = isAct and t.Accent or t.Surface
+                        tb._syncGlyph(isAct and Color3.fromRGB(8, 11, 20) or t.SubText)
+                    end
                 end
             end
 
@@ -2305,30 +2603,41 @@ do
                 local tabName = tostring(tcfg.Name or "Tab")
                 local isBottom = tcfg.Side == "Right"
                 local btn = uiMake("TextButton", {
-                    Size = UDim2.new(1, 0, 0, 36),
+                    Size = UDim2.new(1, 0, 0, 38),
                     BackgroundColor3 = th.Card,
-                    BackgroundTransparency = 0.5,
+                    BackgroundTransparency = 0.65,
                     Text = "",
                     AutoButtonColor = false,
                     BorderSizePixel = 0,
                     LayoutOrder = isBottom and 900 or (#winObj.Tabs + 1),
                 }, tabList)
-                uiMake("UICorner", { CornerRadius = UDim.new(0, 9) }, btn)
+                uiMake("UICorner", { CornerRadius = UDim.new(0, 10) }, btn)
 
                 local bar = uiMake("Frame", {
-                    Position = UDim2.fromOffset(0, 6),
-                    Size = UDim2.new(0, 3, 1, -12),
+                    Position = UDim2.fromOffset(0, 7),
+                    Size = UDim2.new(0, 3, 1, -14),
                     BackgroundColor3 = th.Accent,
                     BorderSizePixel = 0,
                     Visible = false,
                 }, btn)
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, bar)
 
+                local iconBox = uiMake("Frame", {
+                    AnchorPoint = Vector2.new(0, 0.5),
+                    Position = UDim2.new(0, 9, 0.5, 0),
+                    Size = UDim2.fromOffset(22, 22),
+                    BackgroundColor3 = th.Surface,
+                    BorderSizePixel = 0,
+                    ZIndex = 5,
+                }, btn)
+                uiMake("UICorner", { CornerRadius = UDim.new(0, 7) }, iconBox)
+                local syncGlyph = uiDrawTabGlyph(iconBox, tabName, th.SubText)
+
                 local title = uiMake("TextLabel", {
-                    Position = UDim2.fromOffset(12, 0),
-                    Size = UDim2.new(1, -46, 1, 0),
+                    Position = UDim2.fromOffset(38, 0),
+                    Size = UDim2.new(1, -68, 1, 0),
                     BackgroundTransparency = 1,
-                    Text = (tabIcons[tabName] or "•") .. "  " .. (tabName == "Discord" and "Info" or tabName),
+                    Text = tabName == "Discord" and "Info" or tabName,
                     Font = Enum.Font.GothamBold,
                     TextSize = 13,
                     TextColor3 = th.Text,
@@ -2349,8 +2658,8 @@ do
                 uiMake("UICorner", { CornerRadius = UDim.new(1, 0) }, countPill)
 
                 local page = uiMake("ScrollingFrame", {
-                    Position = UDim2.fromOffset(12, 10),
-                    Size = UDim2.new(1, -24, 1, -20),
+                    Position = UDim2.fromOffset(14, 12),
+                    Size = UDim2.new(1, -28, 1, -24),
                     BackgroundTransparency = 1,
                     BorderSizePixel = 0,
                     ScrollBarThickness = 4,
@@ -2365,6 +2674,8 @@ do
                     Name = tabName,
                     _btn = btn,
                     _bar = bar,
+                    _iconBox = iconBox,
+                    _syncGlyph = syncGlyph,
                     _title = title,
                     _page = page,
                     _sections = {},
@@ -2372,30 +2683,60 @@ do
 
                 if tabName == "Farm" then
                     local tele = uiMake("Frame", {
-                        Size = UDim2.new(1, 0, 0, 46),
-                        BackgroundColor3 = th.Card,
+                        Size = UDim2.new(1, 0, 0, 56),
+                        BackgroundTransparency = 1,
                         BorderSizePixel = 0,
                         LayoutOrder = 0,
                     }, page)
-                    uiMake("UICorner", { CornerRadius = UDim.new(0, 10) }, tele)
-                    local teleStroke = uiStyleStroke(tele, th, true)
-                    local teleLbl = uiMake("TextLabel", {
-                        Position = UDim2.fromOffset(12, 0),
-                        Size = UDim2.new(1, -24, 1, 0),
-                        BackgroundTransparency = 1,
-                        Text = "Telemetry initializing...",
-                        Font = Enum.Font.GothamSemibold,
-                        TextSize = 12,
-                        TextColor3 = th.Accent,
-                        TextXAlignment = Enum.TextXAlignment.Left,
-                        TextTruncate = Enum.TextTruncate.AtEnd,
-                    }, tele)
+                    uiMake("UIListLayout", { FillDirection = Enum.FillDirection.Horizontal, Padding = UDim.new(0, 8) }, tele)
+
+                    local function mkKpi(caption, initVal)
+                        local tile = uiMake("Frame", {
+                            Size = UDim2.new(0.333, -6, 1, 0),
+                            BackgroundColor3 = th.Card,
+                            BorderSizePixel = 0,
+                        }, tele)
+                        uiMake("UICorner", { CornerRadius = UDim.new(0, 11) }, tile)
+                        local st = uiStyleStroke(tile, th, false)
+                        local cap = uiMake("TextLabel", {
+                            Position = UDim2.fromOffset(12, 7),
+                            Size = UDim2.new(1, -24, 0, 13),
+                            BackgroundTransparency = 1,
+                            Text = caption,
+                            Font = Enum.Font.GothamBold,
+                            TextSize = 10,
+                            TextColor3 = th.SubText,
+                            TextXAlignment = Enum.TextXAlignment.Left,
+                        }, tile)
+                        local vLbl = uiMake("TextLabel", {
+                            Position = UDim2.fromOffset(12, 23),
+                            Size = UDim2.new(1, -24, 0, 22),
+                            BackgroundTransparency = 1,
+                            Text = initVal,
+                            Font = Enum.Font.GothamBlack,
+                            TextSize = 13,
+                            TextColor3 = th.Accent,
+                            TextXAlignment = Enum.TextXAlignment.Left,
+                            TextTruncate = Enum.TextTruncate.AtEnd,
+                        }, tile)
+                        return tile, st, cap, vLbl
+                    end
+                    local t1, s1, c1, wLbl = mkKpi("WALLET", "$0")
+                    local t2, s2, c2, pLbl = mkKpi("PEN SLOTS", "0 / 0 free")
+                    local t3, s3, c3, yLbl = mkKpi("WORLD  •  MOVE", "Day  •  Idle")
+                    winObj.BentoWallet = wLbl
+                    winObj.BentoPen = pLbl
+                    winObj.BentoCycle = yLbl
+                    winObj.TelemetryLabel = pLbl
+
                     table.insert(lib._themeHooks, function(t)
-                        tele.BackgroundColor3 = t.Card
-                        teleStroke.Color = t.Accent
-                        teleLbl.TextColor3 = t.Accent
+                        for _, tup in ipairs({ { t1, s1, c1, wLbl }, { t2, s2, c2, pLbl }, { t3, s3, c3, yLbl } }) do
+                            tup[1].BackgroundColor3 = t.Card
+                            tup[2].Color = t.Stroke
+                            tup[3].TextColor3 = t.SubText
+                            tup[4].TextColor3 = t.Accent
+                        end
                     end)
-                    winObj.TelemetryLabel = teleLbl
                 end
 
                 function tabObj.SyncBadge()
@@ -2465,9 +2806,9 @@ do
                         Position = UDim2.new(1, -12, 0.5, 0),
                         Size = UDim2.fromOffset(18, 18),
                         BackgroundTransparency = 1,
-                        Text = expanded and "▼" or "▶",
+                        Text = expanded and "-" or "+",
                         Font = Enum.Font.GothamBold,
-                        TextSize = 11,
+                        TextSize = 13,
                         TextColor3 = th.SubText,
                     }, headBtn)
 
@@ -2484,7 +2825,7 @@ do
                     HUB.Connect(headBtn.MouseButton1Click, function()
                         expanded = not expanded
                         body.Visible = expanded
-                        chev.Text = expanded and "▼" or "▶"
+                        chev.Text = expanded and "-" or "+"
                     end)
 
                     local secObj = { Name = secName, _toggles = {} }
@@ -2515,6 +2856,8 @@ do
                     title.TextColor3 = isAct and t.Accent or t.Text
                     countPill.BackgroundColor3 = t.Surface
                     countPill.TextColor3 = t.Accent
+                    iconBox.BackgroundColor3 = isAct and t.Accent or t.Surface
+                    syncGlyph(isAct and Color3.fromRGB(8, 11, 20) or t.SubText)
                 end)
 
                 table.insert(winObj.Tabs, tabObj)
@@ -2610,7 +2953,7 @@ do
                 lib.DockOpen = not lib.DockOpen
                 refreshDock()
                 if not next(lib.Pinned) then
-                    notify("Quick Dock", "Click 📌 on any Toggle or Button to pin it here", 4)
+                    notify("Quick Dock", "Click PIN on any Toggle or Button to pin it here", 4)
                 end
             end)
             HUB.Connect(minBtn.MouseButton1Click, function()
@@ -2628,8 +2971,11 @@ do
             table.insert(lib._themeHooks, function(t)
                 mainFrame.BackgroundColor3 = t.Bg
                 mainStroke.Color = t.Accent
+                ribbonGrad.Color = ColorSequence.new(t.Accent, t.Accent2)
                 header.BackgroundColor3 = t.Sidebar
+                headerGlowGrad.Color = ColorSequence.new(t.Accent, t.Accent2)
                 winTitle.TextColor3 = t.Text
+                liveDot.BackgroundColor3 = t.Success
                 activeBadge.TextColor3 = t.Accent
                 searchBox.BackgroundColor3 = t.Surface
                 searchBox.TextColor3 = t.Text
@@ -2637,7 +2983,9 @@ do
                 searchStroke.Color = t.Stroke
                 sidebar.BackgroundColor3 = t.Sidebar
                 playerCard.BackgroundColor3 = t.Card
+                playerStroke.Color = t.Stroke
                 timeLbl.TextColor3 = t.SubText
+                shieldHint.TextColor3 = t.Success
                 logoGrad.Color = ColorSequence.new(t.Accent, t.Accent2)
                 miniPill.BackgroundColor3 = t.Bg
                 miniPill.TextColor3 = t.Accent
@@ -2652,20 +3000,21 @@ do
                 while HUB.Alive and rootGui.Parent do
                     if mainFrame.Visible then
                         timeLbl.Text = "Session: " .. HUB.FormatTime(os.clock() - startClock)
-                        if winObj.TelemetryLabel and HUB.FreePenSlots then
+                        local hk = lib.ToggleKey and lib.ToggleKey.Name or "RightControl"
+                        shieldHint.Text = "SHIELD ACTIVE  •  " .. hk
+                        if HUB.FreePenSlots then
                             local freeSlots, cap, placed, equipped = HUB.FreePenSlots()
                             local owner = HUB.MovementOwner and HUB.MovementOwner() or "Idle"
                             local cycle = HUB.IsNight and (HUB.IsNight() and "Night" or "Day") or "?"
-                            winObj.TelemetryLabel.Text = string.format(
-                                "Wallet: %s   |   Pen: %d+%d/%d (%d free)   |   %s   |   Move: %s",
-                                HUB.FormatMoney(HUB.Money and HUB.Money() or 0),
-                                placed or 0,
-                                equipped or 0,
-                                cap or 0,
-                                freeSlots or 0,
-                                cycle,
-                                tostring(owner)
-                            )
+                            if winObj.BentoWallet then
+                                winObj.BentoWallet.Text = HUB.FormatMoney(HUB.Money and HUB.Money() or 0)
+                            end
+                            if winObj.BentoPen then
+                                winObj.BentoPen.Text = string.format("%d+%d / %d (%d free)", placed or 0, equipped or 0, cap or 0, freeSlots or 0)
+                            end
+                            if winObj.BentoCycle then
+                                winObj.BentoCycle.Text = string.format("%s  •  %s", cycle, tostring(owner))
+                            end
                         end
                     end
                     task.wait(1.0)
@@ -3191,6 +3540,18 @@ function HUB.HasMutation(record, name)
     return false
 end
 
+function HUB.HasAnyMutation(record, names)
+    if type(names) ~= "table" then
+        return HUB.HasMutation(record, names)
+    end
+    for _, name in ipairs(names) do
+        if HUB.HasMutation(record, name) then
+            return true
+        end
+    end
+    return false
+end
+
 function HUB.MutationText(mutations)
     if type(mutations) ~= "table" or next(mutations) == nil then
         return ""
@@ -3460,19 +3821,6 @@ function HUB.StealHome()
         end
         if node and node:IsA("BasePart") then
             return node.CFrame:PointToWorldSpace(offsets[index])
-        end
-    end
-    local plot = HUB.OwnPlot()
-    if plot then
-        local anchor = HUB.PenAnchor()
-        if anchor then
-            return anchor + Vector3.new(0, 3, 0)
-        end
-        local ok, pivot = pcall(function()
-            return plot:GetPivot()
-        end)
-        if ok and pivot then
-            return pivot.Position + Vector3.new(0, 6, 0)
         end
     end
     return Vector3.new(528.7, 70.57, -364.11)
@@ -4366,13 +4714,252 @@ function HUB.ReleaseMovement(owner)
     if owner == nil or m.Owner == owner then
         m.Owner = nil
         m.Since = 0
+        if HUB.FlightActive then
+            HUB.EndFlight()
+        end
     end
     HUB.SetShield(owner, false)
+    HUB.ReleaseBelt(owner)
+end
+
+HUB.Movement.LastUgiScan = HUB.Movement.LastUgiScan or 0
+HUB.Movement.BeltOwners = HUB.Movement.BeltOwners or {}
+HUB.Movement.HeldBeltParts = HUB.Movement.HeldBeltParts or {}
+HUB.Movement.GodEnabled = HUB.Movement.GodEnabled or false
+HUB.Movement.GodPartOriginals = HUB.Movement.GodPartOriginals or setmetatable({}, { __mode = "k" })
+HUB.Movement.ShieldMethod = HUB.Movement.ShieldMethod or "Hybrid (Both)"
+HUB.Movement.SwapRecord = HUB.Movement.SwapRecord or nil
+HUB.Movement.GodBreakJoints = HUB.Movement.GodBreakJoints
+
+function HUB.Grounded()
+    local hum = HUB.Humanoid()
+    if not hum then
+        return false
+    end
+    local okMat, mat = pcall(function()
+        return hum.FloorMaterial
+    end)
+    if okMat and mat and mat ~= Enum.Material.Air then
+        return true
+    end
+    local okState, st = pcall(function()
+        return hum:GetState()
+    end)
+    if okState and (st == Enum.HumanoidStateType.Running or st == Enum.HumanoidStateType.RunningNoPhysics or st == Enum.HumanoidStateType.Landed) then
+        return true
+    end
+    return false
+end
+
+local function getPlayerControls()
+    local ok, ctrl = pcall(function()
+        local ps = localPlayer and localPlayer:FindFirstChild("PlayerScripts")
+        local pm = ps and ps:FindFirstChild("PlayerModule")
+        return pm and require(pm):GetControls() or nil
+    end)
+    return ok and ctrl or nil
+end
+
+function HUB.UndoSwap()
+    local rec = HUB.Movement.SwapRecord
+    if not rec then
+        return false
+    end
+    HUB.Movement.SwapRecord = nil
+    if rec.Conns then
+        for _, conn in ipairs(rec.Conns) do
+            pcall(function()
+                conn:Disconnect()
+            end)
+        end
+    end
+    local char = rec.Char
+    local orig = rec.OrigHum
+    local clone = rec.CloneHum
+    if orig and char and char.Parent then
+        pcall(function()
+            if clone then
+                orig.Health = math.max(orig.Health or 0, clone.Health or 0)
+            end
+            if orig.Parent ~= char then
+                orig.Parent = char
+            end
+        end)
+        if type(HUB.ApplyAntiDeath) == "function" then
+            HUB.ApplyAntiDeath(orig)
+        end
+        local ctrl = getPlayerControls()
+        if ctrl then
+            pcall(function()
+                ctrl.humanoid = orig
+            end)
+        end
+        local cam = workspace.CurrentCamera
+        if cam and clone and cam.CameraSubject == clone then
+            pcall(function()
+                cam.CameraSubject = orig
+            end)
+        end
+    end
+    if clone then
+        pcall(function()
+            clone:Destroy()
+        end)
+    end
+    return true
+end
+
+local function applyHumanoidSwap()
+    local char = localPlayer and localPlayer.Character
+    local orig = char and char:FindFirstChildOfClass("Humanoid") or nil
+    if not char or not orig or (tonumber(orig.Health) or 0) <= 0 then
+        return false
+    end
+    local existing = HUB.Movement.SwapRecord
+    if existing and existing.Char == char and existing.CloneHum == orig and existing.OrigHum then
+        return true
+    elseif existing then
+        HUB.UndoSwap()
+    end
+
+    local okArch, prevArch = pcall(function()
+        local a = orig.Archivable
+        orig.Archivable = true
+        return a
+    end)
+    local okClone, clone = pcall(function()
+        return orig:Clone()
+    end)
+    if okArch then
+        pcall(function()
+            orig.Archivable = prevArch
+        end)
+    end
+    if not okClone or not clone then
+        return false
+    end
+
+    local conns = {}
+    pcall(function()
+        clone.Name = orig.Name
+        clone.BreakJointsOnDeath = false
+        clone:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+        clone.Parent = char
+    end)
+
+    -- Mirror animations between cloned controller humanoid and original animator
+    local origAnim = orig:FindFirstChildOfClass("Animator")
+    local cloneAnim = clone:FindFirstChildOfClass("Animator")
+    if cloneAnim and origAnim and type(cloneAnim.AnimationPlayed) ~= "nil" then
+        local okAnimConn, c = pcall(function()
+            return cloneAnim.AnimationPlayed:Connect(function(track)
+                if track and track.Animation and origAnim then
+                    pcall(function()
+                        local t = origAnim:LoadAnimation(track.Animation)
+                        if t then t:Play() end
+                    end)
+                end
+            end)
+        end)
+        if okAnimConn and c then
+            table.insert(conns, c)
+        end
+    end
+
+    pcall(function()
+        orig.Parent = nil
+    end)
+    local ctrl = getPlayerControls()
+    if ctrl then
+        pcall(function()
+            ctrl.humanoid = clone
+        end)
+    end
+    local cam = workspace.CurrentCamera
+    if cam then
+        pcall(function()
+            cam.CameraSubject = clone
+        end)
+    end
+
+    HUB.Movement.SwapRecord = {
+        Char = char,
+        OrigHum = orig,
+        CloneHum = clone,
+        Conns = conns,
+    }
+    if type(HUB.ApplyAntiDeath) == "function" then
+        HUB.ApplyAntiDeath(clone)
+    end
+    return true
+end
+
+function HUB.DisableUgiMonitor(force)
+    if type(getconnections) ~= "function" then
+        return 0
+    end
+    local now = os.clock()
+    if not force and (now - (HUB.Movement.LastUgiScan or 0)) < 1.5 then
+        return 0
+    end
+    HUB.Movement.LastUgiScan = now
+
+    local function isUgiConnection(fn)
+        if type(debug) == "table" and type(debug.info) == "function" then
+            local ok, src, name = pcall(debug.info, fn, "sn")
+            if ok and (string.find(tostring(src or ""), "UGI", 1, true) or string.find(tostring(name or ""), "UGI", 1, true)) then
+                return true
+            end
+        end
+        local infoFn = type(getinfo) == "function" and getinfo
+            or (type(debug) == "table" and type(debug.getinfo) == "function" and debug.getinfo)
+            or nil
+        if infoFn then
+            local ok, info = pcall(infoFn, fn)
+            if ok and type(info) == "table" then
+                local src = tostring(info.source or info.short_src or "")
+                local name = tostring(info.name or "")
+                if string.find(src, "UGI", 1, true) or string.find(name, "UGI", 1, true) then
+                    return true
+                end
+            end
+        end
+        return false
+    end
+
+    local signals = {}
+    if RunService.Heartbeat then table.insert(signals, RunService.Heartbeat) end
+    if RunService.PreSimulation then table.insert(signals, RunService.PreSimulation) end
+    if RunService.PostSimulation then table.insert(signals, RunService.PostSimulation) end
+
+    local disabled = 0
+    for _, sig in ipairs(signals) do
+        local ok, conns = pcall(getconnections, sig)
+        if ok and type(conns) == "table" then
+            for _, conn in ipairs(conns) do
+                local fn = conn and conn.Function
+                if type(fn) == "function" and isUgiConnection(fn) then
+                    local dOk = pcall(function()
+                        if type(conn.Disable) == "function" then
+                            conn:Disable()
+                        elseif type(conn.Disconnect) == "function" then
+                            conn:Disconnect()
+                        end
+                    end)
+                    if dOk then
+                        disabled += 1
+                    end
+                end
+            end
+        end
+    end
+    return disabled
 end
 
 function HUB.SetShield(owner, active)
     if not owner then
         table.clear(HUB.Movement.Shields)
+        HUB.UndoSwap()
         return
     end
     if active then
@@ -4380,27 +4967,239 @@ function HUB.SetShield(owner, active)
     else
         HUB.Movement.Shields[owner] = nil
     end
+
+    local shielded = next(HUB.Movement.Shields) ~= nil
+    local method = HUB.Movement.ShieldMethod or "Hybrid (Both)"
+    if shielded then
+        if method == "Disable Monitor" or method == "Hybrid (Both)" then
+            HUB.DisableUgiMonitor(false)
+        end
+        if method == "Humanoid Swap" or method == "Hybrid (Both)" then
+            applyHumanoidSwap()
+        end
+    else
+        HUB.UndoSwap()
+    end
 end
 
 function HUB.IsShielded()
     return next(HUB.Movement.Shields) ~= nil
 end
 
-local function flySegment(goal, speed, timeout, shouldStop, trackFn)
+local function collectBeltParts()
+    local parts = {}
+    local seen = {}
+    local function addNode(node)
+        if not node then
+            return
+        end
+        if node:IsA("BasePart") then
+            if not seen[node] then
+                seen[node] = true
+                table.insert(parts, node)
+            end
+        elseif node.GetDescendants then
+            for _, desc in ipairs(node:GetDescendants()) do
+                if desc:IsA("BasePart") and not seen[desc] then
+                    seen[desc] = true
+                    table.insert(parts, desc)
+                end
+            end
+        end
+    end
+
+    local belt = type(HUB.Belt) == "function" and HUB.Belt() or nil
+    addNode(belt)
+    local plot = type(HUB.OwnPlot) == "function" and HUB.OwnPlot() or nil
+    if plot and plot.GetDescendants then
+        for _, desc in ipairs(plot:GetDescendants()) do
+            if desc:IsA("BasePart") and not seen[desc] then
+                local lower = string.lower(desc.Name)
+                if string.find(lower, "belt", 1, true) or string.find(lower, "treadmill", 1, true) then
+                    seen[desc] = true
+                    table.insert(parts, desc)
+                end
+            end
+        end
+    end
+    return parts
+end
+
+function HUB.HoldBelt(owner)
+    local key = owner or "default"
+    HUB.Movement.BeltOwners[key] = true
+    if HUB.Farm and (HUB.Farm.TreadmillRiding or HUB.OnBelt()) then
+        HUB.LeaveBelt()
+    end
+    if #HUB.Movement.HeldBeltParts == 0 then
+        for _, part in ipairs(collectBeltParts()) do
+            local snap = {
+                Part = part,
+                CanTouch = part.CanTouch,
+                CanCollide = part.CanCollide,
+                CFrame = part.CFrame,
+            }
+            table.insert(HUB.Movement.HeldBeltParts, snap)
+            pcall(function()
+                part.CanTouch = false
+                part.CanCollide = false
+                part.CFrame = snap.CFrame - Vector3.new(0, 120, 0)
+            end)
+        end
+    end
+end
+
+function HUB.ReleaseBelt(owner)
+    if owner == nil then
+        table.clear(HUB.Movement.BeltOwners)
+    else
+        HUB.Movement.BeltOwners[owner] = nil
+    end
+    if next(HUB.Movement.BeltOwners) ~= nil then
+        return
+    end
+    for _, snap in ipairs(HUB.Movement.HeldBeltParts) do
+        if snap.Part and snap.Part.Parent then
+            pcall(function()
+                snap.Part.CFrame = snap.CFrame
+                snap.Part.CanTouch = snap.CanTouch
+                snap.Part.CanCollide = snap.CanCollide
+            end)
+        end
+    end
+    table.clear(HUB.Movement.HeldBeltParts)
+end
+
+function HUB.GodMode(enable)
+    local want = enable == true
+    HUB.Movement.GodEnabled = want
+    local hum = HUB.Humanoid()
+    local char = localPlayer and localPlayer.Character
+    local states = {
+        Enum.HumanoidStateType.FallingDown,
+        Enum.HumanoidStateType.Ragdoll,
+        Enum.HumanoidStateType.Physics,
+        Enum.HumanoidStateType.GettingUp,
+        Enum.HumanoidStateType.Seated,
+        Enum.HumanoidStateType.PlatformStanding,
+    }
+    if want then
+        HUB.DisableUgiMonitor(false)
+        if hum then
+            if HUB.Movement.GodBreakJoints == nil then
+                pcall(function()
+                    HUB.Movement.GodBreakJoints = hum.BreakJointsOnDeath
+                end)
+            end
+            pcall(function()
+                hum.BreakJointsOnDeath = false
+                for _, st in ipairs(states) do
+                    hum:SetStateEnabled(st, false)
+                end
+            end)
+        end
+        if char then
+            for _, part in ipairs(char:GetDescendants()) do
+                if part:IsA("BasePart") then
+                    if HUB.Movement.GodPartOriginals[part] == nil then
+                        HUB.Movement.GodPartOriginals[part] = part.CanCollide
+                    end
+                    pcall(function()
+                        part.CanCollide = false
+                    end)
+                end
+            end
+        end
+    else
+        for part, orig in pairs(HUB.Movement.GodPartOriginals) do
+            if part and part.Parent then
+                pcall(function()
+                    part.CanCollide = orig
+                end)
+            end
+        end
+        table.clear(HUB.Movement.GodPartOriginals)
+        local prevBreak = HUB.Movement.GodBreakJoints
+        HUB.Movement.GodBreakJoints = nil
+        if hum then
+            local antiRagdoll = HUB.Char and HUB.Char.AntiRagdoll == true
+            local antiDeath = HUB.Char and HUB.Char.AntiDeath == true
+            pcall(function()
+                if not antiRagdoll then
+                    hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, true)
+                    hum:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, true)
+                    hum:SetStateEnabled(Enum.HumanoidStateType.Physics, true)
+                end
+                hum:SetStateEnabled(Enum.HumanoidStateType.GettingUp, true)
+                hum:SetStateEnabled(Enum.HumanoidStateType.Seated, true)
+                hum:SetStateEnabled(Enum.HumanoidStateType.PlatformStanding, true)
+                if not antiDeath and prevBreak ~= nil then
+                    hum.BreakJointsOnDeath = prevBreak
+                end
+            end)
+        end
+    end
+end
+
+function HUB.BeginFlight()
+    HUB.FlightActive = true
+    HUB.DisableUgiMonitor(true)
+    HUB.GodMode(true)
+    local hum = HUB.Humanoid()
+    if hum then
+        pcall(function()
+            hum.PlatformStand = true
+        end)
+    end
+    local root = HUB.Root()
+    if root then
+        pcall(function()
+            root.AssemblyLinearVelocity = Vector3.zero
+            root.AssemblyAngularVelocity = Vector3.zero
+        end)
+    end
+end
+
+function HUB.EndFlight()
+    HUB.FlightActive = false
+    local root = HUB.Root()
+    if root then
+        pcall(function()
+            root.AssemblyLinearVelocity = Vector3.zero
+            root.AssemblyAngularVelocity = Vector3.zero
+        end)
+    end
+    HUB.GodMode(false)
+    HUB.ReleaseBelt("fly")
+    local hum = HUB.Humanoid()
+    if hum then
+        pcall(function()
+            hum.PlatformStand = false
+        end)
+    end
+end
+
+HUB.AddCleanup(function()
+    HUB.EndFlight()
+    HUB.UndoSwap()
+    HUB.ReleaseBelt(nil)
+end)
+
+local function flySegment(goal, speed, timeout, shouldStop, trackFn, arriveRadius)
     local root = HUB.Root()
     if not root or typeof(goal) ~= "Vector3" then
         return false, "no_root"
     end
     speed = math.clamp(tonumber(speed) or 260, 10, 1000)
-    local adaptiveSpeed = speed
+    arriveRadius = tonumber(arriveRadius) or 2.2
+    local stepSignal = RunService.PreSimulation or RunService.Heartbeat
     local deadline = os.clock() + (tonumber(timeout) or 20)
     local lastDist = (goal - root.Position).Magnitude
     local stuckTimer = 0
-    local lastPos = root.Position
 
     while HUB.Alive and os.clock() < deadline do
-        if HUB.AntiGuard and HUB.AntiGuard.Busy then
-            RunService.Heartbeat:Wait()
+        if HUB.AntiGuard and HUB.AntiGuard.Busy and HUB.Movement.Owner ~= "antiguard" then
+            stepSignal:Wait()
             continue
         end
         if shouldStop then
@@ -4422,14 +5221,22 @@ local function flySegment(goal, speed, timeout, shouldStop, trackFn)
             end
         end
 
-        local dt = math.max(RunService.Heartbeat:Wait(), 0.004166666666666667)
+        local hum = HUB.Humanoid()
+        if hum and not hum.PlatformStand then
+            pcall(function()
+                hum.PlatformStand = true
+            end)
+        end
+        HUB.DisableUgiMonitor(false)
+
+        local dt = math.clamp(stepSignal:Wait(), 0.004166666666666667, 0.05)
         if not currentRoot.Parent then
             return false, "respawned"
         end
 
         local delta = goal - currentRoot.Position
         local distance = delta.Magnitude
-        if distance <= 1.6 then
+        if distance <= arriveRadius then
             pcall(function()
                 currentRoot.AssemblyLinearVelocity = Vector3.zero
                 currentRoot.AssemblyAngularVelocity = Vector3.zero
@@ -4438,41 +5245,29 @@ local function flySegment(goal, speed, timeout, shouldStop, trackFn)
         end
 
         local dir = delta.Unit
-        -- Detect server rubberband / pullback and adapt velocity cleanly
-        local movedVec = currentRoot.Position - lastPos
-        if movedVec:Dot(dir) < -8 and movedVec.Magnitude > 10 then
-            adaptiveSpeed = math.max(110, adaptiveSpeed * 0.68)
-            lastPos = currentRoot.Position
-            RunService.Heartbeat:Wait()
-            continue
-        elseif adaptiveSpeed < speed then
-            adaptiveSpeed = math.min(speed, adaptiveSpeed + speed * 0.35 * dt)
-        end
-        if movedVec.Magnitude > math.max(18, adaptiveSpeed * dt * 3.5) then
-            lastPos = currentRoot.Position
-        end
-
-        local step = math.min(adaptiveSpeed * dt, distance, 32)
-        local nextPos = currentRoot.Position + dir * step
-        local flat = Vector3.new(dir.X, 0, dir.Z)
-        local rot = flat.Magnitude > 0.05 and CFrame.lookAt(Vector3.zero, flat.Unit) or currentRoot.CFrame.Rotation
-
         stuckTimer += dt
-        if stuckTimer >= 0.45 then
-            if lastDist - distance < adaptiveSpeed * 0.08 then
-                nextPos = currentRoot.Position + dir * math.min(distance, math.max(4, adaptiveSpeed * dt * 2))
+        if stuckTimer >= 0.4 then
+            local progress = lastDist - distance
+            if progress < -15 then
+                -- Brief settle on sudden server pullback instead of fighting with extra teleports
+                task.wait(0.06)
+            elseif math.abs(progress) < speed * 0.1 then
+                local nudge = math.min(distance, 4.5)
+                pcall(function()
+                    currentRoot.CFrame = CFrame.new(currentRoot.Position + dir * nudge) * currentRoot.CFrame.Rotation
+                end)
             end
             lastDist = distance
             stuckTimer = 0
         end
 
-        local vel = dir * math.min(adaptiveSpeed, distance / math.max(0.06, dt)) + Vector3.new(0, workspace.Gravity * dt * 0.5, 0)
+        -- Pure physics velocity driven during PreSimulation with gravity compensation (no per-frame CFrame fighting)
+        local moveSpeed = math.min(speed, distance / math.max(dt * 1.5, 0.025))
+        local vel = dir * moveSpeed + Vector3.new(0, workspace.Gravity * dt * 0.5, 0)
         pcall(function()
-            currentRoot.CFrame = CFrame.new(nextPos) * rot
             currentRoot.AssemblyLinearVelocity = vel
             currentRoot.AssemblyAngularVelocity = Vector3.zero
         end)
-        lastPos = nextPos
     end
     return false, "timeout"
 end
@@ -4487,39 +5282,66 @@ function HUB.FlyTo(target, speed, timeout, shouldStop, options)
     end
     options = type(options) == "table" and options or {}
 
-    if not options.SkipLineCheck and not options.Track then
-        local splitX = HUB.SeparationX()
-        if (root.Position.X < splitX) ~= (target.X < splitX) then
-            local gate = HUB.StealHome()
-            if gate and (gate - root.Position).Magnitude > 10 and (gate - target).Magnitude > 10 then
-                local ok, reason = flySegment(gate + Vector3.new(0, 3, 0), speed, timeout, shouldStop)
-                if not ok then
-                    return false, reason
-                end
-                root = HUB.Root()
-                if not root then
-                    return false, "no_root"
+    local startedFlight = not HUB.FlightActive
+    local holdKey = (not options.AllowBelt and startedFlight) and "fly" or nil
+    if holdKey then
+        HUB.HoldBelt(holdKey)
+    end
+    if startedFlight then
+        HUB.BeginFlight()
+    end
+
+    local okRun, resOk, resReason = pcall(function()
+        local arcHeight = tonumber(options.ArcHeight) or 0
+        if not options.SkipLineCheck and not options.Track and arcHeight <= 0 then
+            local splitX = HUB.SeparationX()
+            if (root.Position.X < splitX) ~= (target.X < splitX) then
+                local gate = HUB.StealHome()
+                if gate and (gate - root.Position).Magnitude > 10 and (gate - target).Magnitude > 10 then
+                    local okGate, reasonGate = flySegment(gate + Vector3.new(0, 3, 0), speed, timeout, shouldStop, nil, options.ArriveRadius)
+                    if not okGate then
+                        return false, reasonGate
+                    end
+                    root = HUB.Root()
+                    if not root then
+                        return false, "no_root"
+                    end
                 end
             end
         end
-    end
 
-    local arcHeight = tonumber(options.ArcHeight) or 0
-    if arcHeight > 0 and (target - root.Position).Magnitude > 24 then
-        local cruiseY = math.max(root.Position.Y, target.Y) + arcHeight
-        local lift = Vector3.new(root.Position.X, cruiseY, root.Position.Z)
-        local over = Vector3.new(target.X, cruiseY, target.Z)
-        local ok, reason = flySegment(lift, speed, timeout, shouldStop)
-        if not ok then
-            return false, reason
+        if arcHeight > 0 and (target - root.Position).Magnitude > 24 then
+            local startPos = root.Position
+            local cruiseY = math.max(startPos.Y, target.Y) + arcHeight
+            local climbPos = Vector3.new(
+                startPos.X + (target.X - startPos.X) * 0.25,
+                startPos.Y + (cruiseY - startPos.Y) * 0.70,
+                startPos.Z + (target.Z - startPos.Z) * 0.25
+            )
+            local over = Vector3.new(target.X, cruiseY, target.Z)
+            local okClimb, reasonClimb = flySegment(climbPos, speed, timeout, shouldStop, nil, 4)
+            if not okClimb then
+                return false, reasonClimb
+            end
+            local okCruise, reasonCruise = flySegment(over, speed, timeout, shouldStop, nil, 4)
+            if not okCruise then
+                return false, reasonCruise
+            end
         end
-        ok, reason = flySegment(over, speed, timeout, shouldStop)
-        if not ok then
-            return false, reason
-        end
-    end
 
-    return flySegment(target, speed, timeout, shouldStop, options.Track)
+        return flySegment(target, speed, timeout, shouldStop, options.Track, options.ArriveRadius)
+    end)
+
+    if startedFlight and not options.KeepFlight then
+        HUB.EndFlight()
+    end
+    if holdKey and not options.KeepFlight then
+        HUB.ReleaseBelt(holdKey)
+    end
+    if not okRun then
+        return false, "error"
+    end
+    return resOk, resReason
 end
 
 -- Carrying state & weld inspection --------------------------------------------
@@ -4541,10 +5363,125 @@ function HUB.CarryingUid()
     return nil
 end
 
+function HUB.IsEggCarriedByOther(uid)
+    if type(uid) ~= "string" or uid == "" then
+        return false
+    end
+    local holder = workspace:FindFirstChild("AreaEggSlotsClient")
+    local node = workspace:FindFirstChild(uid) or (holder and holder:FindFirstChild(uid))
+    if not node then
+        return false
+    end
+    local myChar = localPlayer and localPlayer.Character
+    local function belongsToOtherPlayer(part)
+        local cur = part
+        while cur and cur ~= workspace do
+            local plr = Players:GetPlayerFromCharacter(cur)
+            if plr then
+                return cur ~= myChar and plr ~= localPlayer
+            end
+            cur = cur.Parent
+        end
+        return false
+    end
+    local items = node:GetDescendants()
+    table.insert(items, node)
+    for _, inst in ipairs(items) do
+        if inst:IsA("JointInstance") or inst:IsA("WeldConstraint") or inst:IsA("RigidConstraint") then
+            if (inst.Part0 and belongsToOtherPlayer(inst.Part0)) or (inst.Part1 and belongsToOtherPlayer(inst.Part1)) then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+HUB.StealQueue = HUB.StealQueue or {
+    Priority = {},
+    Skipped = {},
+    NextSeq = 0,
+    ForcedUid = nil,
+    LastWallSealed = nil,
+}
+
+function HUB.PrioritizeSteal(uid, once)
+    if type(uid) ~= "string" or uid == "" then
+        return false
+    end
+    local q = HUB.StealQueue
+    q.Skipped[uid] = nil
+    if HUB.Farm and HUB.Farm.Steal and HUB.Farm.Steal.Blacklist then
+        HUB.Farm.Steal.Blacklist[uid] = nil
+    end
+    q.NextSeq += 1
+    q.Priority[uid] = { Seq = q.NextSeq, Once = once == true }
+    if type(HUB.RefreshStealPanel) == "function" then
+        pcall(HUB.RefreshStealPanel)
+    end
+    return true
+end
+
+function HUB.CancelSteal(uid, toggleUnskip)
+    if type(uid) ~= "string" or uid == "" then
+        return false
+    end
+    local q = HUB.StealQueue
+    q.Priority[uid] = nil
+    if q.ForcedUid == uid then
+        q.ForcedUid = nil
+    end
+    if toggleUnskip and q.Skipped[uid] then
+        q.Skipped[uid] = nil
+    else
+        q.Skipped[uid] = true
+    end
+    if HUB.CarryingUid() == uid then
+        HUB.DropCarriedEgg()
+    end
+    if type(HUB.RefreshStealPanel) == "function" then
+        pcall(HUB.RefreshStealPanel)
+    end
+    return true
+end
+
+function HUB.StealNow(uid)
+    if type(uid) ~= "string" or uid == "" then
+        return false
+    end
+    local q = HUB.StealQueue
+    q.ForcedUid = uid
+    HUB.PrioritizeSteal(uid, true)
+    HUB.Spawn(HUB.StealPass, true)
+    return true
+end
+
+function HUB.ClearStealQueue()
+    local q = HUB.StealQueue
+    table.clear(q.Priority)
+    table.clear(q.Skipped)
+    q.ForcedUid = nil
+    if HUB.Farm and HUB.Farm.Steal and HUB.Farm.Steal.Blacklist then
+        table.clear(HUB.Farm.Steal.Blacklist)
+    end
+    if type(HUB.RefreshStealPanel) == "function" then
+        pcall(HUB.RefreshStealPanel)
+    end
+end
+
 function HUB.DropCarriedEgg()
     local eggState = HUB.Modules.EggState
     if type(eggState) == "table" and type(eggState.DropFieldEgg) == "function" then
         pcall(eggState.DropFieldEgg, "PlayerRequest")
+    end
+end
+
+function HUB.DropAtSafeZone()
+    if HUB.FlightActive then
+        HUB.EndFlight()
+    end
+    task.wait(0.2)
+    if HUB.CarryingUid() then
+        HUB.DropCarriedEgg()
     end
 end
 
@@ -4553,6 +5490,7 @@ function HUB.FlyHomeAndDrop(speed, highArc, shouldStop)
     if not carried then
         return true
     end
+    HUB.HoldBelt("steal")
     local home = HUB.StealHome()
     if home and HUB.DistanceTo(home) > 8 then
         local arc = highArc and 34 or 0
@@ -4561,11 +5499,10 @@ function HUB.FlyHomeAndDrop(speed, highArc, shouldStop)
                 return "dropped"
             end
             return shouldStop and shouldStop() or false
-        end, { ArcHeight = arc, SkipLineCheck = true })
+        end, { ArcHeight = arc, SkipLineCheck = arc > 0, KeepFlight = true })
     end
-    if HUB.CarryingUid() then
-        HUB.DropCarriedEgg()
-    end
+    HUB.DropAtSafeZone()
+    HUB.ReleaseBelt("steal")
     return HUB.WaitFor(function()
         return HUB.CarryingUid() == nil
     end, 2)
@@ -5037,6 +5974,370 @@ do
             HUB.Spawn(HUB.StealPass, true)
         end,
     })
+
+    HUB.UI.Toggle(section, {
+        Name = "Steal Panel",
+        Note = "Floating VIP browser for live field eggs with Steal, #1 Priority and Skip controls",
+        Default = false,
+        Callback = function(value)
+            if type(HUB.SetStealPanelVisible) == "function" then
+                HUB.SetStealPanelVisible(value == true)
+            end
+        end,
+    })
+
+    HUB.UI.Button(section, {
+        Name = "Clear Steal Queue",
+        ButtonText = "Clear",
+        ConfirmText = "Cleared",
+        Callback = function()
+            HUB.ClearStealQueue()
+            HUB.SetStatus(HUB.UI.Handles["Steal Status"], "Cleared steal priority queue & skip list")
+        end,
+    })
+end
+
+-- VIP Floating Steal Target Panel --------------------------------------------
+
+do
+    local sp = {
+        Gui = nil,
+        Frame = nil,
+        Scroll = nil,
+        CountLbl = nil,
+        EmptyLbl = nil,
+        Rows = {},
+        AccentBar = nil,
+        Border = nil,
+        Header = nil,
+        TitleLbl = nil,
+        Visible = false,
+        NextRefresh = 0,
+    }
+    HUB.StealPanel = sp
+
+    local function spTheme()
+        return HUB.Themes[HUB.ThemeName] or HUB.Themes["Abyss Cyan"]
+    end
+
+    function HUB.EnsureStealPanel()
+        if sp.Gui and sp.Gui.Parent then
+            return sp.Gui
+        end
+        local theme = spTheme()
+        local gui = Instance.new("ScreenGui")
+        gui.Name = HUB.RandomName()
+        gui.ResetOnSpawn = false
+        gui.IgnoreGuiInset = true
+        gui.DisplayOrder = 46
+        gui.Enabled = false
+        gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+        local card = Instance.new("Frame", gui)
+        card.Name = "StealPanelCard"
+        card.AnchorPoint = Vector2.new(1, 0.5)
+        card.Position = UDim2.new(1, -18, 0.52, 0)
+        card.Size = UDim2.fromOffset(308, 286)
+        card.BackgroundColor3 = theme.Bg
+        card.BackgroundTransparency = 0.06
+        card.BorderSizePixel = 0
+        card.Active = true
+        card.ClipsDescendants = true
+        Instance.new("UICorner", card).CornerRadius = UDim.new(0, 14)
+
+        local border = Instance.new("UIStroke", card)
+        border.Thickness = 1.2
+        border.Color = theme.Stroke
+        sp.Border = border
+
+        local accentBar = Instance.new("Frame", card)
+        accentBar.Size = UDim2.new(1, 0, 0, 3)
+        accentBar.BackgroundColor3 = Color3.new(1, 1, 1)
+        accentBar.BorderSizePixel = 0
+        local grad = Instance.new("UIGradient", accentBar)
+        grad.Color = ColorSequence.new(theme.Accent, theme.Accent2)
+        sp.AccentBar = grad
+
+        local header = Instance.new("Frame", card)
+        header.Position = UDim2.fromOffset(0, 3)
+        header.Size = UDim2.new(1, 0, 0, 36)
+        header.BackgroundColor3 = theme.Surface
+        header.BackgroundTransparency = 0.2
+        header.BorderSizePixel = 0
+        sp.Header = header
+
+        local title = Instance.new("TextLabel", header)
+        title.BackgroundTransparency = 1
+        title.Position = UDim2.fromOffset(12, 0)
+        title.Size = UDim2.new(1, -138, 1, 0)
+        title.Font = Enum.Font.GothamBlack
+        title.TextSize = 12
+        title.TextXAlignment = Enum.TextXAlignment.Left
+        title.TextColor3 = theme.Text
+        title.Text = "STEAL TARGETS"
+        sp.TitleLbl = title
+
+        local countLbl = Instance.new("TextLabel", header)
+        countLbl.AnchorPoint = Vector2.new(1, 0.5)
+        countLbl.Position = UDim2.new(1, -78, 0.5, 0)
+        countLbl.Size = UDim2.fromOffset(48, 20)
+        countLbl.BackgroundColor3 = theme.Bg
+        countLbl.BorderSizePixel = 0
+        countLbl.Font = Enum.Font.GothamBold
+        countLbl.TextSize = 10
+        countLbl.TextColor3 = theme.Accent
+        countLbl.Text = "0 LIVE"
+        Instance.new("UICorner", countLbl).CornerRadius = UDim.new(0, 6)
+        sp.CountLbl = countLbl
+
+        local clrBtn = Instance.new("TextButton", header)
+        clrBtn.AnchorPoint = Vector2.new(1, 0.5)
+        clrBtn.Position = UDim2.new(1, -34, 0.5, 0)
+        clrBtn.Size = UDim2.fromOffset(40, 22)
+        clrBtn.BackgroundColor3 = theme.Bg
+        clrBtn.BorderSizePixel = 0
+        clrBtn.Font = Enum.Font.GothamBold
+        clrBtn.TextSize = 10
+        clrBtn.TextColor3 = theme.SubText
+        clrBtn.Text = "Reset"
+        clrBtn.AutoButtonColor = false
+        Instance.new("UICorner", clrBtn).CornerRadius = UDim.new(0, 6)
+        HUB.Connect(clrBtn.MouseButton1Click, function()
+            HUB.ClearStealQueue()
+        end)
+
+        local closeBtn = Instance.new("TextButton", header)
+        closeBtn.AnchorPoint = Vector2.new(1, 0.5)
+        closeBtn.Position = UDim2.new(1, -8, 0.5, 0)
+        closeBtn.Size = UDim2.fromOffset(22, 22)
+        closeBtn.BackgroundColor3 = theme.Bg
+        closeBtn.BorderSizePixel = 0
+        closeBtn.Font = Enum.Font.GothamBold
+        closeBtn.TextSize = 11
+        closeBtn.TextColor3 = theme.SubText
+        closeBtn.Text = "X"
+        closeBtn.AutoButtonColor = false
+        Instance.new("UICorner", closeBtn).CornerRadius = UDim.new(0, 6)
+        HUB.Connect(closeBtn.MouseButton1Click, function()
+            HUB.SetStealPanelVisible(false)
+            if HUB.UI.Handles["Steal Panel"] then
+                HUB.Write(HUB.UI.Handles["Steal Panel"], false, false)
+            end
+        end)
+
+        -- Draggable header
+        local dragging, dragStart, startPos = false, nil, nil
+        HUB.Connect(header.InputBegan, function(inp)
+            if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+                dragging = true
+                dragStart = Vector2.new(inp.Position.X, inp.Position.Y)
+                startPos = card.Position
+            end
+        end)
+        HUB.Connect(UserInputService.InputChanged, function(inp)
+            if dragging and (inp.UserInputType == Enum.UserInputType.MouseMovement or inp.UserInputType == Enum.UserInputType.Touch) then
+                local delta = Vector2.new(inp.Position.X, inp.Position.Y) - dragStart
+                card.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+            end
+        end)
+        HUB.Connect(UserInputService.InputEnded, function(inp)
+            if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+                dragging = false
+            end
+        end)
+
+        local scroll = Instance.new("ScrollingFrame", card)
+        scroll.Position = UDim2.fromOffset(8, 44)
+        scroll.Size = UDim2.new(1, -16, 1, -52)
+        scroll.BackgroundTransparency = 1
+        scroll.BorderSizePixel = 0
+        scroll.ScrollBarThickness = 3
+        scroll.CanvasSize = UDim2.fromOffset(0, 0)
+        local layout = Instance.new("UIListLayout", scroll)
+        layout.Padding = UDim.new(0, 5)
+        layout.SortOrder = Enum.SortOrder.LayoutOrder
+        sp.Scroll = scroll
+
+        local emptyLbl = Instance.new("TextLabel", card)
+        emptyLbl.AnchorPoint = Vector2.new(0.5, 0.5)
+        emptyLbl.Position = UDim2.new(0.5, 0, 0.55, 0)
+        emptyLbl.Size = UDim2.new(1, -24, 0, 28)
+        emptyLbl.BackgroundTransparency = 1
+        emptyLbl.Font = Enum.Font.Gotham
+        emptyLbl.TextSize = 12
+        emptyLbl.TextColor3 = theme.SubText
+        emptyLbl.Text = "No matching field eggs right now"
+        emptyLbl.Visible = false
+        sp.EmptyLbl = emptyLbl
+
+        sp.Frame = card
+        sp.Gui = gui
+        pcall(function()
+            gui:SetAttribute("ApexEggHubOwned", true)
+            gui.Parent = HUB.GuiParent()
+        end)
+        return gui
+    end
+
+    local function buildRow(index, parent, theme)
+        local row = Instance.new("Frame", parent)
+        row.Size = UDim2.new(1, -4, 0, 38)
+        row.BackgroundColor3 = theme.Surface
+        row.BorderSizePixel = 0
+        row.LayoutOrder = index
+        Instance.new("UICorner", row).CornerRadius = UDim.new(0, 8)
+        local st = Instance.new("UIStroke", row)
+        st.Thickness = 1
+        st.Color = theme.Stroke
+
+        local nameLbl = Instance.new("TextLabel", row)
+        nameLbl.BackgroundTransparency = 1
+        nameLbl.Position = UDim2.fromOffset(8, 3)
+        nameLbl.Size = UDim2.new(1, -138, 0, 16)
+        nameLbl.Font = Enum.Font.GothamBold
+        nameLbl.TextSize = 11
+        nameLbl.TextXAlignment = Enum.TextXAlignment.Left
+        nameLbl.TextTruncate = Enum.TextTruncate.AtEnd
+        nameLbl.TextColor3 = theme.Text
+
+        local infoLbl = Instance.new("TextLabel", row)
+        infoLbl.BackgroundTransparency = 1
+        infoLbl.Position = UDim2.fromOffset(8, 19)
+        infoLbl.Size = UDim2.new(1, -138, 0, 14)
+        infoLbl.Font = Enum.Font.Gotham
+        infoLbl.TextSize = 10
+        infoLbl.TextXAlignment = Enum.TextXAlignment.Left
+        infoLbl.TextTruncate = Enum.TextTruncate.AtEnd
+        infoLbl.TextColor3 = theme.SubText
+
+        local function mkBtn(xOff, w, txt, bgColor, textColor)
+            local b = Instance.new("TextButton", row)
+            b.AnchorPoint = Vector2.new(1, 0.5)
+            b.Position = UDim2.new(1, xOff, 0.5, 0)
+            b.Size = UDim2.fromOffset(w, 24)
+            b.BackgroundColor3 = bgColor
+            b.BorderSizePixel = 0
+            b.Font = Enum.Font.GothamBold
+            b.TextSize = 10
+            b.TextColor3 = textColor
+            b.Text = txt
+            b.AutoButtonColor = false
+            Instance.new("UICorner", b).CornerRadius = UDim.new(0, 6)
+            return b
+        end
+
+        local stealBtn = mkBtn(-82, 44, "Steal", theme.Accent, Color3.fromRGB(10, 12, 18))
+        local prioBtn = mkBtn(-44, 34, "#1", theme.Bg, theme.Text)
+        local skipBtn = mkBtn(-6, 34, "Skip", theme.Bg, theme.SubText)
+
+        local rec = {
+            Frame = row,
+            Stroke = st,
+            NameLbl = nameLbl,
+            InfoLbl = infoLbl,
+            StealBtn = stealBtn,
+            PrioBtn = prioBtn,
+            SkipBtn = skipBtn,
+            Uid = nil,
+        }
+        HUB.Connect(stealBtn.MouseButton1Click, function()
+            if rec.Uid then
+                HUB.StealNow(rec.Uid)
+            end
+        end)
+        HUB.Connect(prioBtn.MouseButton1Click, function()
+            if rec.Uid then
+                if HUB.StealQueue.Priority[rec.Uid] then
+                    HUB.StealQueue.Priority[rec.Uid] = nil
+                    HUB.RefreshStealPanel()
+                else
+                    HUB.PrioritizeSteal(rec.Uid, false)
+                end
+            end
+        end)
+        HUB.Connect(skipBtn.MouseButton1Click, function()
+            if rec.Uid then
+                HUB.CancelSteal(rec.Uid, false)
+            end
+        end)
+        sp.Rows[index] = rec
+        return rec
+    end
+
+    function HUB.RefreshStealPanel(forceSnap)
+        local gui = sp.Gui
+        if not gui or not gui.Enabled then
+            return 0
+        end
+        local theme = spTheme()
+        if sp.Frame then sp.Frame.BackgroundColor3 = theme.Bg end
+        if sp.Border then sp.Border.Color = theme.Stroke end
+        if sp.Header then sp.Header.BackgroundColor3 = theme.Surface end
+        if sp.TitleLbl then sp.TitleLbl.TextColor3 = theme.Text end
+        if sp.AccentBar then sp.AccentBar.Color = ColorSequence.new(theme.Accent, theme.Accent2) end
+
+        local _, list = HUB.PickStealTarget(forceSnap == true)
+        list = list or {}
+        local shown = math.min(#list, 14)
+        sp.CountLbl.Text = string.format("%d LIVE", #list)
+        sp.EmptyLbl.Visible = (shown == 0)
+        sp.Scroll.CanvasSize = UDim2.fromOffset(0, shown * 43)
+
+        for i = 1, shown do
+            local entry = list[i]
+            local row = sp.Rows[i] or buildRow(i, sp.Scroll, theme)
+            row.Uid = entry.Uid
+            row.Frame.Visible = true
+            row.Frame.BackgroundColor3 = theme.Surface
+            local isQueued = HUB.StealQueue.Priority[entry.Uid] ~= nil
+            row.Stroke.Color = isQueued and theme.Accent or theme.Stroke
+            row.NameLbl.Text = string.format("#%d %s", i, HUB.EggName(entry.Category))
+            row.NameLbl.TextColor3 = theme.Text
+            row.InfoLbl.Text = string.format("%s | %s | %dm", HUB.FormatRate(entry.Value), entry.AreaId, math.floor(entry.Distance or 0))
+            row.InfoLbl.TextColor3 = theme.SubText
+            row.StealBtn.BackgroundColor3 = theme.Accent
+            row.PrioBtn.BackgroundColor3 = isQueued and theme.Accent2 or theme.Bg
+            row.PrioBtn.TextColor3 = isQueued and Color3.fromRGB(10, 12, 18) or theme.Text
+        end
+        for i = shown + 1, #sp.Rows do
+            sp.Rows[i].Uid = nil
+            sp.Rows[i].Frame.Visible = false
+        end
+        return shown
+    end
+
+    function HUB.SetStealPanelVisible(show)
+        sp.Visible = show == true
+        local gui = sp.Visible and HUB.EnsureStealPanel() or sp.Gui
+        if gui then
+            gui.Enabled = sp.Visible
+            if sp.Visible then
+                HUB.RefreshStealPanel(true)
+            end
+        end
+    end
+
+    HUB.Connect(RunService.Heartbeat, function()
+        if not sp.Visible or not sp.Gui or not sp.Gui.Enabled then
+            return
+        end
+        local now = os.clock()
+        if now >= sp.NextRefresh then
+            sp.NextRefresh = now + 0.5
+            HUB.RefreshStealPanel(false)
+        end
+    end)
+
+    HUB.AddCleanup(function()
+        sp.Visible = false
+        if sp.Gui then
+            pcall(function()
+                sp.Gui:Destroy()
+            end)
+        end
+        sp.Gui = nil
+        table.clear(sp.Rows)
+    end)
 end
 
 -- Anti Guard V1 engine + floating pill toggle card ---------------------------
@@ -5252,6 +6553,8 @@ do
 
         ag.Busy = true
         ag.BusySince = os.clock()
+        HUB.HoldBelt("antiguard")
+        HUB.GodMode(true)
         if ag.Render then
             ag.Render()
         end
@@ -5266,21 +6569,22 @@ do
 
             if isLightDark then
                 hum.PlatformStand = true
+                local agStepSignal = RunService.PreSimulation or RunService.Heartbeat
                 local times = { 0.1, 0.33, 0.56 }
                 local started = os.clock()
                 for _, t in ipairs(times) do
                     while HUB.Alive and os.clock() - started < t do
-                        RunService.Heartbeat:Wait()
+                        agStepSignal:Wait()
                     end
                     pivotChar(char, root, hopTarget, CFrame.new())
-                    RunService.PreSimulation:Wait()
+                    agStepSignal:Wait()
                 end
                 while HUB.Alive and os.clock() - started < 0.75 do
-                    RunService.Heartbeat:Wait()
+                    agStepSignal:Wait()
                 end
                 pivotChar(char, root, startPos, CFrame.new())
                 while HUB.Alive and os.clock() - started < 0.8 do
-                    RunService.Heartbeat:Wait()
+                    agStepSignal:Wait()
                 end
             else
                 local hops = 6
@@ -5300,6 +6604,8 @@ do
             end)
         end)
 
+        HUB.GodMode(false)
+        HUB.ReleaseBelt("antiguard")
         if not ok then
             pcall(function()
                 local hum2 = HUB.Humanoid()
@@ -5342,6 +6648,27 @@ end
 function HUB.PickStealTarget(forceRefresh)
     local snapshot = HUB.Snapshot(forceRefresh == true)
     local steal = HUB.Farm.Steal
+    local q = HUB.StealQueue
+    local sealedNow = HUB.WallSealed()
+    if q.LastWallSealed == false and sealedNow == true then
+        table.clear(q.Priority)
+        table.clear(q.Skipped)
+        q.ForcedUid = nil
+        table.clear(steal.Blacklist)
+    else
+        for uid in pairs(q.Priority) do
+            if not snapshot[uid] then
+                q.Priority[uid] = nil
+            end
+        end
+        for uid in pairs(q.Skipped) do
+            if not snapshot[uid] then
+                q.Skipped[uid] = nil
+            end
+        end
+    end
+    q.LastWallSealed = sealedNow
+
     local owned = HUB.OwnedUidSet()
     local now = os.clock()
     local candidates = {}
@@ -5352,26 +6679,36 @@ function HUB.PickStealTarget(forceRefresh)
 
     for uid, record in pairs(snapshot) do
         if type(record) == "table" and typeof(record.BottomCFrame) == "CFrame" and not owned[uid] then
+            local forced = q.ForcedUid == uid
+            local prioEntry = q.Priority[uid]
+            local skipped = q.Skipped[uid] == true and not forced
+            local carriedOther = HUB.IsEggCarriedByOther(uid)
             local category = HUB.RecordCategory(record)
             local state = tostring(record.State or "")
-            local eligible = state == "Slot" or state == "Dropped"
-            local blacklisted = (steal.Blacklist[uid] or 0) > now
+            local eligible = (state == "Slot" or state == "Dropped") and not skipped and not carriedOther
+            local blacklisted = not forced and (steal.Blacklist[uid] or 0) > now
             local areaAllowed = next(steal.Areas) == nil or steal.Areas[tostring(record.AreaId)] == true
             local rarity = HUB.RarityNumber(category)
             local value = HUB.EggValue(record)
             local mutated = HUB.HasMutations(record)
+            local bypassFilters = forced or prioEntry ~= nil
 
-            if specificActive and not specificCategories[category] then
-                eligible = false
+            if not bypassFilters then
+                if specificActive and not specificCategories[category] then
+                    eligible = false
+                end
+                if steal.OnlyMutated and not mutated then
+                    eligible = false
+                end
+                if not areaAllowed or rarity < steal.MinRarity or value < steal.MinValue then
+                    eligible = false
+                end
             end
-            if steal.OnlyMutated and not mutated then
-                eligible = false
-            end
-            if steal.AntiGuard and HUB.NearGuard(record.BottomCFrame.Position, agRadius, false) then
+            if not forced and steal.AntiGuard and HUB.NearGuard(record.BottomCFrame.Position, agRadius, false) then
                 eligible = false
             end
 
-            if eligible and not blacklisted and areaAllowed and rarity >= steal.MinRarity and value >= steal.MinValue then
+            if eligible and not blacklisted then
                 local boost = 0
                 if steal.MissingRift and (riftShortfall[category] or 0) > 0 then
                     boost += 2
@@ -5392,6 +6729,8 @@ function HUB.PickStealTarget(forceRefresh)
                     CFrame = record.BottomCFrame,
                     State = state,
                     Boost = boost,
+                    Forced = forced,
+                    QueueSeq = prioEntry and prioEntry.Seq or 0,
                     Distance = HUB.DistanceTo(record.BottomCFrame.Position),
                 })
             end
@@ -5399,6 +6738,12 @@ function HUB.PickStealTarget(forceRefresh)
     end
 
     table.sort(candidates, function(a, b)
+        if a.Forced ~= b.Forced then
+            return a.Forced
+        end
+        if a.QueueSeq ~= b.QueueSeq then
+            return a.QueueSeq > b.QueueSeq
+        end
         if a.Boost ~= b.Boost then
             return a.Boost > b.Boost
         end
@@ -5468,7 +6813,7 @@ local function grabEgg(uid, position, speed, shouldStop)
         end
         local livePos = resolveFieldEggPosition(uid, position)
         if HUB.DistanceTo(livePos) > 10 then
-            HUB.FlyTo(livePos + Vector3.new(0, 2.5, 0), speed, 2.5, shouldStop, { SkipLineCheck = true })
+            HUB.FlyTo(livePos + Vector3.new(0, 2.5, 0), speed, 2.5, shouldStop, { SkipLineCheck = true, KeepFlight = true })
         end
 
         local prompt = HUB.FindPrompt(livePos, "CarryAreaEgg", 18, uid)
@@ -5545,6 +6890,8 @@ function HUB.StealPass(manual)
 
     steal.Active = true
     HUB.SetShield("steal", true)
+    HUB.HoldBelt("steal")
+    HUB.BeginFlight()
 
     local ok = pcall(function()
         local hum = HUB.Humanoid()
@@ -5563,14 +6910,51 @@ function HUB.StealPass(manual)
         ))
 
         local position = target.CFrame.Position
+        local function makeEggTracker(uid, fallbackPos)
+            local lastPos = resolveFieldEggPosition(uid, fallbackPos)
+            local lastAt = os.clock()
+            local smoothVel = Vector3.zero
+            return function()
+                local cur = resolveFieldEggPosition(uid, lastPos)
+                local now = os.clock()
+                local dt = now - lastAt
+                if dt > 0.008 then
+                    local inst = (cur - lastPos) / dt
+                    if inst.Magnitude < 250 then
+                        smoothVel = smoothVel:Lerp(inst, 0.3)
+                    end
+                    lastPos = cur
+                    lastAt = now
+                end
+                local lead = math.clamp(localPlayer:GetNetworkPing() + 0.06, 0.04, 0.25)
+                return cur + smoothVel * lead + Vector3.new(0, 2.5, 0)
+            end
+        end
+
+        local function stabilizeCharacterParts()
+            local c = localPlayer and localPlayer.Character
+            local r = HUB.Root()
+            if not c or not r then
+                return
+            end
+            for _, part in ipairs(c:GetChildren()) do
+                if part:IsA("BasePart") and part ~= r and (part.Position - r.Position).Magnitude > 10 then
+                    pcall(function()
+                        part.CFrame = r.CFrame
+                        part.AssemblyAngularVelocity = Vector3.zero
+                    end)
+                end
+            end
+        end
+
         if HUB.DistanceTo(position) > 6 then
             local reached = HUB.FlyTo(position + Vector3.new(0, 2.5, 0), steal.TweenSpeed, 20, stop, {
-                Track = target.State == "Dropped" and function()
-                    return resolveFieldEggPosition(target.Uid, position) + Vector3.new(0, 2.5, 0)
-                end or nil,
+                Track = target.State == "Dropped" and makeEggTracker(target.Uid, position) or nil,
+                KeepFlight = true,
             })
             if not reached then
                 steal.Blacklist[target.Uid] = os.clock() + 5
+                if HUB.StealQueue.ForcedUid == target.Uid then HUB.StealQueue.ForcedUid = nil end
                 HUB.SetStatus(HUB.UI.Handles["Steal Status"], "Could not reach the egg")
                 return
             end
@@ -5578,8 +6962,15 @@ function HUB.StealPass(manual)
 
         if not grabEgg(target.Uid, position, steal.TweenSpeed, stop) then
             steal.Blacklist[target.Uid] = os.clock() + 4
+            if HUB.StealQueue.ForcedUid == target.Uid then HUB.StealQueue.ForcedUid = nil end
             HUB.SetStatus(HUB.UI.Handles["Steal Status"], "Carry failed, trying another egg")
             return
+        end
+        stabilizeCharacterParts()
+        if HUB.StealQueue.ForcedUid == target.Uid then HUB.StealQueue.ForcedUid = nil end
+        local qEntry = HUB.StealQueue.Priority[target.Uid]
+        if qEntry and qEntry.Once then
+            HUB.StealQueue.Priority[target.Uid] = nil
         end
 
         -- Trigger guard-aware ForestStrike & high-altitude return arc if nearby guard is active
@@ -5624,10 +7015,10 @@ function HUB.StealPass(manual)
                 end
             end
             return stop()
-        end, { ArcHeight = arcHeight, SkipLineCheck = true })
+        end, { ArcHeight = arcHeight, SkipLineCheck = true, KeepFlight = true })
 
         if swapTarget then
-            HUB.DropCarriedEgg()
+            HUB.DropAtSafeZone()
             HUB.SetStatus(HUB.UI.Handles["Steal Status"], "Swapping to higher-value egg: " .. HUB.EggName(swapTarget.Category))
             return
         end
@@ -5642,7 +7033,7 @@ function HUB.StealPass(manual)
                 end
             end
         elseif HUB.CarryingUid() then
-            HUB.DropCarriedEgg()
+            HUB.DropAtSafeZone()
             HUB.WaitFor(function()
                 return HUB.CarryingUid() == nil
             end, 2)
@@ -5651,6 +7042,9 @@ function HUB.StealPass(manual)
     end)
 
     steal.Active = false
+    if HUB.FlightActive then
+        HUB.EndFlight()
+    end
     HUB.ReleaseMovement("steal")
     if not ok then
         HUB.SetStatus(HUB.UI.Handles["Steal Status"], "Steal pass interrupted")
@@ -5942,6 +7336,7 @@ function HUB.PlacePass(manual)
     end)
 
     local placedNow = 0
+    HUB.HoldBelt("place")
     pcall(function()
         local anchor = HUB.PenAnchor()
         if not anchor then
@@ -8248,7 +9643,8 @@ local function applyMutationPass(config)
             local cat = HUB.RecordCategory(record)
             local rarity = HUB.RarityNumber(cat)
             local val = HUB.EggValue(record)
-            local eligible = not HUB.HasMutation(record, config.MutationName)
+            local aliases = config.MutationAliases or config.MutationName
+            local eligible = not HUB.HasAnyMutation(record, aliases)
             if config.SkipMutated and HUB.HasMutations(record) then
                 eligible = false
             end
@@ -8338,6 +9734,7 @@ function HUB.FracturedPass()
         ToggleName = "Auto Use Fractured Mutation",
         StatusName = "Mutation Status",
         MutationName = "Fractured",
+        MutationAliases = { "Fractured", "Boss" },
         WantScrambled = false,
         MissingText = "No MutationConsumable found",
         NoTargetText = "No placed egg matches Fractured rules",
@@ -9370,6 +10767,64 @@ function HUB.ScrambledPass()
     })
 end
 
+local SCRAMBLE_CAVE_ENTRY = Vector3.new(2125.7, 73.1, -295.4)
+
+local function scrambleFindPos(event, nodeNames, fallbackPos)
+    if event then
+        for _, name in ipairs(nodeNames) do
+            local node = event:FindFirstChild(name, true)
+            if node then
+                local ok, pivot = pcall(function()
+                    if node:IsA("BasePart") then
+                        return node.Position
+                    elseif node:IsA("Model") then
+                        return node:GetPivot().Position
+                    end
+                    return nil
+                end)
+                if ok and typeof(pivot) == "Vector3" then
+                    return pivot
+                end
+            end
+        end
+    end
+    return fallbackPos
+end
+
+local function scrambleRadius(key, fallbackRadius)
+    local sharedMod = HUB.Require({ "Data", "Scramble" })
+        or HUB.Require({ "Shared", "Scramble" })
+        or HUB.Require({ "Shared", "Modules", "Scramble" })
+    local inter = type(sharedMod) == "table" and type(sharedMod.Interactions) == "table" and sharedMod.Interactions or nil
+    local val = inter and tonumber(inter[key])
+    return (val and val > 0) and val or fallbackRadius
+end
+
+local function scrambleFlyInCave(targetPos, interactRadius, shouldStop)
+    local event = workspace:FindFirstChild("DrScrambleEvent")
+    local entryPos = scrambleFindPos(event, { "Entry", "CaveEntry", "Entrance" }, SCRAMBLE_CAVE_ENTRY)
+    local radius = math.max(4, (tonumber(interactRadius) or 12) * 0.75)
+
+    if not HUB.ClaimMovement("scramble") then
+        return false
+    end
+    local ok = pcall(function()
+        local goal = targetPos or entryPos
+        local root = HUB.Root()
+        if root and (root.Position - goal).Magnitude > radius then
+            if (root.Position - entryPos).Magnitude > 65 and (goal - entryPos).Magnitude < 120 then
+                HUB.FlyTo(entryPos + Vector3.new(0, 3, 0), 260, 18, shouldStop, { SkipLineCheck = true })
+            end
+            HUB.FlyTo(goal + Vector3.new(0, 2.5, 0), 240, 18, shouldStop, {
+                SkipLineCheck = true,
+                ArriveRadius = math.min(radius, 6),
+            })
+        end
+    end)
+    HUB.ReleaseMovement("scramble")
+    return ok
+end
+
 function HUB.ScramblePass(manual)
     local toggle = HUB.UI.Handles["Auto Dr Scramble"]
     if not manual and not HUB.Enabled(toggle) then
@@ -9399,11 +10854,30 @@ function HUB.ScramblePass(manual)
         HUB.TimeRemaining(snapshot.EventEndsAt)
     ))
 
+    local stopFn = function()
+        return not manual and not HUB.Enabled(toggle)
+    end
+    local event = workspace:FindFirstChild("DrScrambleEvent")
+
     if options.Discover and snapshot.Discovered ~= true then
-        HUB.Invoke("RF/Scramble/Request", "Discover")
+        local npcPos = scrambleFindPos(event, { "EscapedExperiment", "DrScramble" }, SCRAMBLE_CAVE_ENTRY)
+        local npcRadius = scrambleRadius("NpcRadius", 12)
+        if scrambleFlyInCave(npcPos, npcRadius, stopFn) then
+            local okD, resD = HUB.Invoke("RF/Scramble/Request", "Discover")
+            if HUB.Success(okD, resD) then
+                HUB.Farm.Scramble.SnapshotAt = 0
+            end
+        end
     end
     if options.Vault and totalParts >= 5 then
-        HUB.Invoke("RF/Scramble/Request", "Vault")
+        local vaultPos = scrambleFindPos(event, { "ExperimentVault", "Vault" }, SCRAMBLE_CAVE_ENTRY)
+        local vaultRadius = scrambleRadius("VaultRadius", 12)
+        if scrambleFlyInCave(vaultPos, vaultRadius, stopFn) then
+            local okV, resV = HUB.Invoke("RF/Scramble/Request", "Vault")
+            if HUB.Success(okV, resV) then
+                HUB.Farm.Scramble.SnapshotAt = 0
+            end
+        end
     end
     if options.Lost then
         HUB.ScrambleLostParts()
@@ -10052,18 +11526,9 @@ function HUB.ApplySpeedJump()
         return
     end
     applyingSpeedJump = true
-    if HUB.Move.SpeedEnabled or HUB.Move.SpeedForced then
-        if not HUB.Move.BaseWalk then
-            HUB.Move.BaseWalk = humanoid.WalkSpeed
-        end
-        local desired = HUB.Move.BaseWalk + HUB.Move.SpeedValue
-        if math.abs(humanoid.WalkSpeed - desired) > 0.5 then
-            pcall(function()
-                humanoid.WalkSpeed = desired
-            end)
-        end
-    end
+    -- Speed Boost uses PreSimulation velocity rather than mutating WalkSpeed to avoid anti-cheat resets & flight interference.
     if HUB.Move.JumpEnabled then
+        HUB.DisableUgiMonitor(false)
         if not HUB.Move.BaseJump then
             HUB.Move.BaseJump = humanoid.JumpPower
         end
@@ -10089,15 +11554,22 @@ function HUB.RestoreNoclip()
     table.clear(HUB.Move.CollideOriginals)
 end
 
+local manualFlyActive = false
+local speedVelActive = false
+
 HUB.AddCleanup(function()
     HUB.Move.Fly = false
     HUB.Move.Noclip = false
     HUB.Move.SpeedEnabled = false
     HUB.Move.SpeedForced = false
     HUB.Move.JumpEnabled = false
+    manualFlyActive = false
+    speedVelActive = false
     HUB.RestoreWalkSpeed()
     HUB.RestoreJumpPower()
     HUB.RestoreNoclip()
+    HUB.GodMode(false)
+    HUB.ReleaseBelt("fly")
     local hum = HUB.Humanoid()
     if hum then
         pcall(function()
@@ -10106,13 +11578,18 @@ HUB.AddCleanup(function()
     end
 end)
 
-HUB.Connect(RunService.Heartbeat, function(dt)
-    HUB.ApplySpeedJump()
+HUB.Connect(RunService.PreSimulation or RunService.Heartbeat, function(dt)
+    dt = math.clamp(tonumber(dt) or 0.016, 0.004166666666666667, 0.05)
 
-    if HUB.Move.Fly then
+    if HUB.Move.Fly and not HUB.FlightActive then
         local root = HUB.Root()
         local humanoid = HUB.Humanoid()
         if root and humanoid then
+            if not manualFlyActive then
+                manualFlyActive = true
+                HUB.SetShield("fly", true)
+                HUB.GodMode(true)
+            end
             humanoid.PlatformStand = true
             local camera = workspace.CurrentCamera
             local direction = Vector3.zero
@@ -10136,15 +11613,63 @@ HUB.Connect(RunService.Heartbeat, function(dt)
             if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
                 direction -= Vector3.yAxis
             end
-            if direction.Magnitude > 0 then
-                root.CFrame += direction.Unit * HUB.Move.FlySpeed * dt
-            end
-            root.AssemblyLinearVelocity = Vector3.zero
-            root.AssemblyAngularVelocity = Vector3.zero
+            local gravityComp = Vector3.new(0, workspace.Gravity * dt * 0.5, 0)
+            local vel = direction.Magnitude > 0 and (direction.Unit * HUB.Move.FlySpeed + gravityComp) or gravityComp
+            pcall(function()
+                root.AssemblyLinearVelocity = vel
+                root.AssemblyAngularVelocity = Vector3.zero
+            end)
+        end
+    elseif manualFlyActive then
+        manualFlyActive = false
+        HUB.SetShield("fly", false)
+        if not HUB.FlightActive then
+            HUB.EndFlight()
         end
     end
 
-    if HUB.Move.AntiVoid then
+    local speedAllowed = (HUB.Move.SpeedEnabled or HUB.Move.SpeedForced)
+        and not HUB.FlightActive
+        and not HUB.Move.Fly
+        and not (HUB.Farm and HUB.Farm.Steal and HUB.Farm.Steal.Active)
+        and not (HUB.Farm and HUB.Farm.TreadmillRiding)
+        and not HUB.IsRagdolled()
+
+    if speedAllowed then
+        local root = HUB.Root()
+        local hum = HUB.Humanoid()
+        if root and hum and not hum.PlatformStand and not hum.Sit and hum.MoveDirection.Magnitude > 0.001 then
+            local flat = Vector3.new(hum.MoveDirection.X, 0, hum.MoveDirection.Z)
+            if flat.Magnitude > 0.001 then
+                speedVelActive = true
+                local curVel = root.AssemblyLinearVelocity
+                pcall(function()
+                    root.AssemblyLinearVelocity = flat.Unit * HUB.Move.SpeedValue + Vector3.new(0, curVel.Y, 0)
+                end)
+            end
+        elseif speedVelActive and root then
+            speedVelActive = false
+            local curVel = root.AssemblyLinearVelocity
+            pcall(function()
+                root.AssemblyLinearVelocity = Vector3.new(0, curVel.Y, 0)
+            end)
+        end
+    elseif speedVelActive then
+        speedVelActive = false
+        local root = HUB.Root()
+        if root and not HUB.FlightActive and not HUB.Move.Fly then
+            local curVel = root.AssemblyLinearVelocity
+            pcall(function()
+                root.AssemblyLinearVelocity = Vector3.new(0, curVel.Y, 0)
+            end)
+        end
+    end
+end)
+
+HUB.Connect(RunService.Heartbeat, function()
+    HUB.ApplySpeedJump()
+
+    if HUB.Move.AntiVoid and not HUB.FlightActive then
         local root = HUB.Root()
         if root and (root.Position.Y < -50 or root.Position.Y > 1500) then
             local safe = HUB.StealHome()
@@ -10159,7 +11684,7 @@ end)
 
 local noclipWasActive = false
 HUB.Connect(RunService.Stepped, function()
-    if not (HUB.Move.Noclip or HUB.IsShielded()) then
+    if not (HUB.Move.Noclip or HUB.Movement.GodEnabled) then
         if noclipWasActive then
             noclipWasActive = false
             HUB.RestoreNoclip()
@@ -10184,14 +11709,17 @@ end)
 HUB.Connect(localPlayer.CharacterAdded, function(character)
     HUB.Move.BaseWalk = nil
     HUB.Move.BaseJump = nil
+    manualFlyActive = false
+    speedVelActive = false
+    HUB.UndoSwap()
     table.clear(HUB.Move.CollideOriginals)
+    table.clear(HUB.Movement.GodPartOriginals)
     if HUB.Char and HUB.Char.TrapOriginals then
         table.clear(HUB.Char.TrapOriginals)
     end
     task.defer(function()
         local hum = character:WaitForChild("Humanoid", 10)
         if hum then
-            HUB.Connect(hum:GetPropertyChangedSignal("WalkSpeed"), HUB.ApplySpeedJump)
             HUB.Connect(hum:GetPropertyChangedSignal("JumpPower"), HUB.ApplySpeedJump)
             HUB.ApplySpeedJump()
             if HUB.Char and HUB.Char.AntiRagdoll then
@@ -10200,6 +11728,9 @@ HUB.Connect(localPlayer.CharacterAdded, function(character)
                     hum:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
                     hum:SetStateEnabled(Enum.HumanoidStateType.Physics, false)
                 end)
+            end
+            if type(HUB.ApplyAntiDeath) == "function" then
+                HUB.ApplyAntiDeath(hum)
             end
         end
     end)
@@ -10229,13 +11760,11 @@ do
 
     HUB.UI.Toggle(section, {
         Name = "Speed Boost",
-        Note = "Adds the boost value to your walk speed and locks it against resets",
+        Note = "Smooth PreSimulation velocity boost while walking (auto-pauses while flying or stealing)",
         Default = false,
         Callback = function(value)
             HUB.Move.SpeedEnabled = value == true
-            if value then
-                HUB.ApplySpeedJump()
-            else
+            if not value then
                 HUB.RestoreWalkSpeed()
             end
         end,
@@ -10250,7 +11779,6 @@ do
         Unit = "studs/s",
         Callback = function(value)
             HUB.Move.SpeedValue = math.clamp(tonumber(value) or 350, 20, 1000)
-            HUB.ApplySpeedJump()
         end,
     })
 
@@ -10258,8 +11786,10 @@ do
         Name = "Jump Boost",
         Default = false,
         Callback = function(value)
-            HUB.Move.JumpEnabled = value == true
-            if value then
+            local active = value == true
+            HUB.Move.JumpEnabled = active
+            HUB.SetShield("jump_boost", active)
+            if active then
                 HUB.ApplySpeedJump()
             else
                 HUB.RestoreJumpPower()
@@ -10281,24 +11811,44 @@ do
 
     HUB.UI.Toggle(section, {
         Name = "Infinite Jump",
-        Note = "Press space again while airborne",
+        Note = "Press space again while airborne (with anti-cheat shield)",
         Default = false,
         Callback = function(value)
-            HUB.Move.InfiniteJump = value == true
+            local active = value == true
+            HUB.Move.InfiniteJump = active
+            HUB.SetShield("jump", active)
+        end,
+    })
+
+    HUB.UI.Dropdown(section, {
+        Name = "Anti-Cheat Shield",
+        Note = "Protection used during flight, auto steal and infinite jump",
+        Options = { "Hybrid (Both)", "Disable Monitor", "Humanoid Swap" },
+        Default = "Hybrid (Both)",
+        Callback = function(value)
+            local method = HUB.DropdownValue(value, "Hybrid (Both)")
+            HUB.Movement.ShieldMethod = method
+            if HUB.IsShielded() then
+                if method == "Disable Monitor" then
+                    HUB.UndoSwap()
+                    HUB.DisableUgiMonitor(true)
+                elseif method == "Humanoid Swap" or method == "Hybrid (Both)" then
+                    HUB.SetShield("__refresh", true)
+                    HUB.SetShield("__refresh", false)
+                end
+            end
         end,
     })
 
     HUB.UI.Toggle(section, {
         Name = "Fly",
-        Note = "WASD to move, Space up, Left Ctrl down",
+        Note = "WASD to move, Space up, Left Ctrl down (PreSimulation velocity)",
         Default = false,
         Callback = function(value)
             HUB.Move.Fly = value == true
-            local humanoid = HUB.Humanoid()
-            if humanoid and not value then
-                pcall(function()
-                    humanoid.PlatformStand = false
-                end)
+            if not value and not HUB.FlightActive then
+                manualFlyActive = false
+                HUB.EndFlight()
             end
         end,
     })
@@ -10319,8 +11869,10 @@ do
         Note = "Walk through walls without breaking accessory collisions on disable",
         Default = false,
         Callback = function(value)
-            HUB.Move.Noclip = value == true
-            if not value then
+            local active = value == true
+            HUB.Move.Noclip = active
+            HUB.SetShield("noclip", active)
+            if not active then
                 HUB.RestoreNoclip()
             end
         end,
@@ -10350,6 +11902,7 @@ do
             HUB.Write(HUB.UI.Handles["Fly"], false, false)
             HUB.Write(HUB.UI.Handles["Noclip"], false, false)
             HUB.Write(HUB.UI.Handles["Infinite Jump"], false, false)
+            HUB.SetShield(nil, false)
             HUB.RestoreWalkSpeed()
             HUB.RestoreJumpPower()
             HUB.RestoreNoclip()
@@ -10363,10 +11916,11 @@ do
 end
 
 -- ============================================================================
--- PLAYER: CHARACTER (Anti Ragdoll V2, Anti Trap, Instant Prompts, True Invis)
+-- PLAYER: CHARACTER (Anti Death, Anti Ragdoll V2, Anti Trap, True Invis)
 -- ============================================================================
 
 HUB.Char = HUB.Char or {
+    AntiDeath = true,
     AntiRagdoll = true,
     AntiFling = true,
     AntiTrap = true,
@@ -10376,7 +11930,68 @@ HUB.Char = HUB.Char or {
     PromptOriginals = setmetatable({}, { __mode = "k" }),
     RagdollBoostUntil = 0,
     InvisBusy = false,
+    InvisPaused = false,
 }
+
+do
+    local hookedHums = setmetatable({}, { __mode = "k" })
+
+    local function healHum(hum)
+        if not hum or not HUB.Char.AntiDeath or HUB.Char.InvisPaused then
+            return
+        end
+        pcall(function()
+            hum.BreakJointsOnDeath = false
+            hum.RequiresNeck = false
+            hum:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+            local maxHp = tonumber(hum.MaxHealth) or 100
+            local hp = tonumber(hum.Health) or 0
+            if maxHp > 0 and hp > 0 and hp < maxHp then
+                hum.Health = maxHp
+            end
+        end)
+    end
+
+    function HUB.ApplyAntiDeath(hum)
+        hum = hum or HUB.Humanoid()
+        if not hum then
+            return
+        end
+        if not HUB.Char.AntiDeath then
+            pcall(function()
+                hum:SetStateEnabled(Enum.HumanoidStateType.Dead, true)
+                hum.BreakJointsOnDeath = true
+            end)
+            return
+        end
+        healHum(hum)
+        if not hookedHums[hum] then
+            hookedHums[hum] = true
+            if type(hum.HealthChanged) == "table" or typeof(hum.HealthChanged) == "RBXScriptSignal" then
+                HUB.Connect(hum.HealthChanged, function(hp)
+                    if HUB.Char.AntiDeath and not HUB.Char.InvisPaused and (tonumber(hp) or 0) > 0 then
+                        healHum(hum)
+                    end
+                end)
+            end
+            HUB.Connect(hum:GetPropertyChangedSignal("MaxHealth"), function()
+                healHum(hum)
+            end)
+            if hum.StateChanged then
+                HUB.Connect(hum.StateChanged, function(_, newState)
+                    if HUB.Char.AntiDeath and not HUB.Char.InvisPaused and newState == Enum.HumanoidStateType.Dead then
+                        healHum(hum)
+                        pcall(function()
+                            hum:ChangeState(Enum.HumanoidStateType.Running)
+                        end)
+                    end
+                end)
+            end
+        end
+    end
+
+    HUB.ApplyAntiDeath(HUB.Humanoid())
+end
 
 do
     local ragdollJoints = {
@@ -10504,6 +12119,10 @@ do
             return
         end
 
+        if HUB.Char.AntiDeath and not HUB.Char.InvisPaused then
+            HUB.ApplyAntiDeath(hum)
+        end
+
         if HUB.Char.AntiFling and not HUB.Move.Fly and not HUB.MovementOwner() then
             local root = char:FindFirstChild("HumanoidRootPart")
             if root and root:IsA("BasePart") then
@@ -10603,7 +12222,7 @@ function HUB.AntiTrapPass()
 end
 
 HUB.Connect(ProximityPromptService.PromptShown, function(prompt)
-    if not prompt or not prompt:IsA("ProximityPrompt") then
+    if not prompt or not prompt:IsA("ProximityPrompt") or prompt.Name == "ClaimLostPart" then
         return
     end
     if HUB.Char.InstantPrompts then
@@ -10620,7 +12239,7 @@ HUB.Connect(ProximityPromptService.PromptShown, function(prompt)
     end
 end)
 
--- True Rig Invisibility (removes body rig cleanly + RightWrist/RightHand proxy)
+-- True Rig Invisibility (server rig break + RightWrist/RightHand proxy)
 do
     local function applyInvisVisual(char)
         if not char then
@@ -10646,8 +12265,17 @@ do
         end
 
         local hipHeight = hum.HipHeight
+        HUB.Char.InvisPaused = true
+        if type(replicatesignal) == "function" then
+            pcall(function()
+                if hum.ServerBreakJoints then
+                    replicatesignal(hum.ServerBreakJoints)
+                end
+            end)
+        end
         task.wait(0.12)
         if not HUB.Char.Invisibility or char.Parent == nil then
+            HUB.Char.InvisPaused = false
             return
         end
 
@@ -10675,6 +12303,8 @@ do
         end)
         char:SetAttribute("InvisApplied", true)
         applyInvisVisual(char)
+        HUB.Fire("RE/RigSync/AskRigWipe")
+        HUB.Char.InvisPaused = false
     end
 
     HUB.Connect(localPlayer.CharacterAdded, function(char)
@@ -10786,6 +12416,16 @@ do
     HUB.UI.Text(section, {
         Name = "Character Status",
         Text = "Character ready",
+    })
+
+    HUB.UI.Toggle(section, {
+        Name = "Anti Death / Auto Heal",
+        Note = "Locks Dead state off, disables BreakJointsOnDeath, restores HP while not invis",
+        Default = true,
+        Callback = function(value)
+            HUB.Char.AntiDeath = value == true
+            HUB.ApplyAntiDeath(HUB.Humanoid())
+        end,
     })
 
     HUB.UI.Toggle(section, {
@@ -12994,17 +14634,25 @@ function HUB.EnsureOverlay()
     local frame = Instance.new("Frame", gui)
     frame.Name = HUB.RandomName()
     frame.Active = true
-    frame.BackgroundColor3 = Color3.fromRGB(24, 24, 28)
-    frame.BackgroundTransparency = 0.25
+    frame.BackgroundColor3 = Color3.fromRGB(10, 14, 24)
+    frame.BackgroundTransparency = 0.08
     frame.BorderSizePixel = 0
     local p = ov.Position or { XScale = 0, XOffset = 16, YScale = 0, YOffset = 16 }
     frame.Position = UDim2.new(p.XScale or 0, p.XOffset or 16, p.YScale or 0, p.YOffset or 16)
-    frame.Size = UDim2.fromOffset(132, 34)
-    Instance.new("UICorner", frame).CornerRadius = UDim.new(0, 12)
+    frame.Size = UDim2.fromOffset(146, 34)
+    Instance.new("UICorner", frame).CornerRadius = UDim.new(1, 0)
     local stroke = Instance.new("UIStroke", frame)
-    stroke.Color = Color3.new(1, 1, 1)
-    stroke.Thickness = 1
-    stroke.Transparency = 0.88
+    stroke.Color = Color3.fromRGB(56, 189, 248)
+    stroke.Thickness = 1.15
+    stroke.Transparency = 0.45
+
+    local pulseDot = Instance.new("Frame", frame)
+    pulseDot.AnchorPoint = Vector2.new(0, 0.5)
+    pulseDot.Position = UDim2.new(0, 11, 0.5, 0)
+    pulseDot.Size = UDim2.fromOffset(6, 6)
+    pulseDot.BackgroundColor3 = Color3.fromRGB(52, 211, 153)
+    pulseDot.BorderSizePixel = 0
+    Instance.new("UICorner", pulseDot).CornerRadius = UDim.new(1, 0)
 
     local uiScale = Instance.new("UIScale", frame)
     ov.UiScale = uiScale
@@ -13024,17 +14672,17 @@ function HUB.EnsureOverlay()
         return l
     end
 
-    ov.FpsLabel = mkLabel(12, 34, Color3.fromRGB(58, 255, 55))
-    mkLabel(48, 22, Color3.fromRGB(150, 150, 158)).Text = "FPS"
+    ov.FpsLabel = mkLabel(22, 34, Color3.fromRGB(52, 211, 153))
+    mkLabel(57, 22, Color3.fromRGB(148, 163, 184)).Text = "FPS"
     local div = Instance.new("Frame", frame)
     div.AnchorPoint = Vector2.new(0.5, 0.5)
     div.BackgroundColor3 = Color3.new(1, 1, 1)
-    div.BackgroundTransparency = 0.85
+    div.BackgroundTransparency = 0.82
     div.BorderSizePixel = 0
-    div.Position = UDim2.new(0, 74, 0.5, 0)
+    div.Position = UDim2.new(0, 84, 0.5, 0)
     div.Size = UDim2.fromOffset(1, 14)
-    ov.PingLabel = mkLabel(82, 30, Color3.fromRGB(58, 255, 55))
-    mkLabel(113, 14, Color3.fromRGB(150, 150, 158)).Text = "ms"
+    ov.PingLabel = mkLabel(92, 30, Color3.fromRGB(52, 211, 153))
+    mkLabel(123, 16, Color3.fromRGB(148, 163, 184)).Text = "ms"
 
     -- Dragging support
     local dragging, dragInput, dragStart, startPos = false, nil, Vector2.zero, nil
@@ -13122,10 +14770,68 @@ HUB.Connect(RunService.RenderStepped, function(dt)
     ov.PingLabel.TextColor3 = pMs <= 90 and Color3.fromRGB(58, 255, 55) or (pMs <= 180 and Color3.fromRGB(255, 214, 84) or Color3.fromRGB(255, 96, 96))
 end)
 
+do
+    local hookedAntiAfk = {}
+
+    function HUB.ApplyAntiAfkHook(enable)
+        if type(getgc) ~= "function" or type(islclosure) ~= "function" or type(debug) ~= "table"
+            or type(debug.info) ~= "function" or type(debug.getupvalues) ~= "function" or type(debug.setupvalue) ~= "function" then
+            return 0
+        end
+        if not enable then
+            for fn, idx in pairs(hookedAntiAfk) do
+                pcall(debug.setupvalue, fn, idx, TeleportService)
+            end
+            table.clear(hookedAntiAfk)
+            return 0
+        end
+        local patched = 0
+        local fakeTp = {
+            Teleport = function() end,
+            TeleportToPlaceInstance = function() end,
+        }
+        local ok, gcList = pcall(getgc, false)
+        if not ok or type(gcList) ~= "table" then
+            return 0
+        end
+        for _, obj in ipairs(gcList) do
+            if type(obj) == "function" and islclosure(obj) then
+                local okInfo, src = pcall(debug.info, obj, "s")
+                if okInfo and string.find(tostring(src or ""), "AntiAFK", 1, true) then
+                    local okUps, ups = pcall(debug.getupvalues, obj)
+                    if okUps and type(ups) == "table" then
+                        for idx, val in pairs(ups) do
+                            local isTp = val == TeleportService
+                            if not isTp and typeof(val) == "Instance" then
+                                local okTp, yesTp = pcall(function()
+                                    return val:IsA("TeleportService")
+                                end)
+                                isTp = okTp and yesTp == true
+                            end
+                            if isTp then
+                                if pcall(debug.setupvalue, obj, idx, fakeTp) then
+                                    hookedAntiAfk[obj] = idx
+                                    patched += 1
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+        return patched
+    end
+
+    HUB.AddCleanup(function()
+        HUB.ApplyAntiAfkHook(false)
+    end)
+end
+
 local function triggerAntiAfk()
     if not HUB.Util.AntiAFK then
         return
     end
+    HUB.ApplyAntiAfkHook(true)
     local ok, virtualUser = pcall(function()
         return game:GetService("VirtualUser")
     end)
@@ -13368,10 +15074,11 @@ do
 
     HUB.UI.Toggle(section, {
         Name = "Anti AFK",
-        Note = "Keeps you in the server while idle",
+        Note = "Neutralizes AntiAFK TeleportService kick & fires idle prevention",
         Default = true,
         Callback = function(value)
             HUB.Util.AntiAFK = value == true
+            HUB.ApplyAntiAfkHook(HUB.Util.AntiAFK)
             HUB.SetStatus(HUB.UI.Handles["Utility Status"], value and "Anti AFK enabled" or "Anti AFK disabled")
         end,
     })
@@ -13432,7 +15139,7 @@ do
 
     HUB.UI.Text(section, {
         Name = "Hub Info Text",
-        Text = "Steal An Egg — Apex Engine v" .. HUB.Version .. "\n100% self-contained Glassmorphic UI • Zero external GitHub dependencies.\nUse 🔍 Search, 📌 Quick Dock & [Bind] on any control.",
+        Text = "Steal An Egg - Apex Engine v" .. HUB.Version .. "\n100% self-contained Glassmorphic UI | Zero external GitHub dependencies.\nUse Search, PIN Quick Dock & [Bind] on any control.",
     })
 
     HUB.UI.Dropdown(section, {
